@@ -88,7 +88,7 @@ export default async function ServicePage({
       />
 
       <section className="bg-surface section service-page__content">
-        <div className="page-x section-y">
+        <div className="page-x section-y pb-0!">
           <div className="grid-page items-start">
             <div className="space-y-4 md:col-span-7 body-text">
               <p className="font-title text-[1.5rem] leading-[1.3] text-foreground md:text-[1.875rem]">
@@ -117,7 +117,7 @@ export default async function ServicePage({
         </div>
       </section>
 
-      <RatesSection section={section} />
+      <RatesSection section={section} closeToPrevious />
 
       <ContactSection
         inquiryLabel={isCourses ? cta.requestLessons : cta.requestEditing}
