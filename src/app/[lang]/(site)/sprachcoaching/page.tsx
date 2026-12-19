@@ -18,11 +18,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const { header, courses } = await getDictionary();
 
   return {
-    title: header.nav.courses,
+    title: courses.meta.title,
     description: courses.meta.description,
     alternates: alternatesFor(lang, "/sprachcoaching"),
     openGraph: {
-      title: header.nav.courses,
+      title: courses.meta.title,
       description: courses.meta.description,
     },
   };

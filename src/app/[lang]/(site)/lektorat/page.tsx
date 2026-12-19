@@ -19,11 +19,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const { header, editing } = await getDictionary();
 
   return {
-    title: header.nav.editing,
+    title: editing.meta.title,
     description: editing.meta.description,
     alternates: alternatesFor(lang, "/lektorat"),
     openGraph: {
-      title: header.nav.editing,
+      title: editing.meta.title,
       description: editing.meta.description,
     },
   };

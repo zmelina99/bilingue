@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Caladea, Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 import { lang } from "next/root-params";
+import { brand } from "@/data/business";
 import JsonLd from "@/components/JsonLd";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { getDictionary } from "@/lib/dictionaries";
@@ -29,10 +30,12 @@ const body = Source_Sans_3({
   variable: "--font-source-sans",
 });
 
+const siteName = `${brand.name}. ${brand.tagline}`;
+
 export async function generateMetadata(): Promise<Metadata> {
   const indexable = isIndexable && indexableLocales.includes(await lang());
   return {
-    title: { default: "Bilingue", template: "%s – Bilingue" },
+    title: { default: siteName, template: `%s – ${siteName}` },
     metadataBase: new URL(siteUrl),
     // Previews, local builds and untranslated locales stay out of search results (see lib/site.ts).
     robots: indexable ? undefined : { index: false, follow: false },

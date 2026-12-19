@@ -8,7 +8,7 @@ No page wording was changed. Everything below is structure, metadata and markup.
 3. **Per-page metadata.** Title, description and canonical URL for every service page (title = service name + section, description = the card's existing text). Added to the existing hreflang setup.
 4. **Sitemap.** The six service URLs were added (German only; fr/en stay `noindex`).
 5. **Structured data (JSON-LD).** `ProfessionalService` on every page (name, address, phone, e-mail, owner, languages, area served: Aeugstertal and Affoltern am Albis). `Service` and `BreadcrumbList` on each service page. Facts from the manuscript only: no prices, reviews or opening hours.
-6. **Landing-page feel.** Each service page has: the text, two buttons (request, and "Weitere Angebote" back to the section overview), clients (Lektorat only) and the contact form. No rates, no "Über mich" and no sibling links: those stay on the section pages.
+6. **Landing-page feel.** Each service page has: the text, two buttons (request, and "Weitere Angebote" back to the section overview), "Tarife" and the contact form. No "Über mich", clients or sibling links: those stay on the section pages.
 7. **More text per service.** Add paragraphs to `details.paragraphs` in `src/dictionaries/de.json` (courses.offer.items / editing.services.items). They show on the page and in the dialog.
 
 ## Where

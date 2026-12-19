@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Bilingue. Sprachen & mehr",
+    "title": "Bilingue. Sprachen & mehr – Deutschunterricht und Lektorat",
     "description": "Coaching in Deutsch und Französisch, Lektorat von Abschlussarbeiten."
   },
   "header": {
@@ -34,6 +34,7 @@
   },
   "courses": {
     "meta": {
+      "title": "Sprachcoaching im Aeugstertal",
       "description": "Deutsch- und Französischunterricht im Aeugstertal. Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats.",
       "keywords": [
         "Sprachcoaching",
@@ -165,6 +166,7 @@
   },
   "editing": {
     "meta": {
+      "title": "Lektorat und Korrektorat",
       "description": "Damit Ihre Botschaft von A bis Z korrekt ist. Ein Angebot für Unternehmen, Verlage, Werbeagenturen, Textbüros, Studierende und andere Auftraggeber.",
       "keywords": [
         "Korrektorat",

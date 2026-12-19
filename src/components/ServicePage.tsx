@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ButtonLink from "@/components/ButtonLink";
-import ClientsSection from "@/components/ClientsSection";
 import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import JsonLd from "@/components/JsonLd";
+import RatesSection from "@/components/RatesSection";
 import { sectionSegment, serviceSections, servicePath, type ServiceSection } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { alternatesFor } from "@/lib/site";
@@ -35,7 +35,7 @@ export async function serviceMetadata(
 ): Promise<Metadata> {
   const lang = await getLocale();
   const { dictionary, item } = await load(section, slug);
-  const title = `${item.title} – ${dictionary.header.nav[section]}`;
+  const title = item.title;
   return {
     title,
     description: item.body,
@@ -117,7 +117,7 @@ export default async function ServicePage({
         </div>
       </section>
 
-      {!isCourses && <ClientsSection />}
+      <RatesSection section={section} />
 
       <ContactSection
         inquiryLabel={isCourses ? cta.requestLessons : cta.requestEditing}
