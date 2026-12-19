@@ -26,7 +26,7 @@ export default async function Home() {
 
   return (
     <div className="flex min-h-dvh flex-col bg-surface home">
-      <Header contactHref={`/${lang}/courses#contact`} className="bg-surface home__header" />
+      <Header contactHref={`/${lang}/sprachcoaching#contact`} className="bg-surface home__header" />
       <main className="relative isolate flex flex-1 flex-col md:overflow-hidden home__main">
         <section className="page-x grid-page flex-1 content-start items-center py-6 max-md:gap-y-0 max-md:pb-12 sm:py-8 md:content-center home__hero">
           {/* Phones: title, service choices, artwork, then the longer text.
@@ -43,7 +43,7 @@ export default async function Home() {
 
             <div className="order-3 mt-5 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-4 md:order-5 md:mt-10 home__actions">
               <ButtonLink
-                href={`/${lang}/courses`}
+                href={`/${lang}/sprachcoaching`}
                 size="lg"
                 arrow
                 className="home__action home__action--courses"
@@ -51,7 +51,7 @@ export default async function Home() {
                 {header.nav.courses}
               </ButtonLink>
               <ButtonLink
-                href={`/${lang}/editing`}
+                href={`/${lang}/lektorat`}
                 variant="outline"
                 size="lg"
                 arrow
@@ -65,7 +65,7 @@ export default async function Home() {
               {hero.body}
             </p>
             <p className="order-6 mt-4 text-sm sm:text-base md:order-4 home__contact-cta">
-              <ArrowLink href={`/${lang}/courses#contact`} className="font-normal">
+              <ArrowLink href={`/${lang}/sprachcoaching#contact`} className="font-normal">
                 {cta.contactDanielle}
               </ArrowLink>
             </p>

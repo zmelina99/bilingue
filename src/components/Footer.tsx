@@ -12,8 +12,8 @@ export default async function Footer() {
   const { header, common, footer, terms } = await getDictionary();
 
   const links = [
-    { href: `/${lang}/courses`, label: header.nav.courses },
-    { href: `/${lang}/editing`, label: header.nav.editing },
+    { href: `/${lang}/sprachcoaching`, label: header.nav.courses },
+    { href: `/${lang}/lektorat`, label: header.nav.editing },
   ];
 
   return (

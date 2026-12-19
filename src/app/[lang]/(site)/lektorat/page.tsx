@@ -1,29 +1,18 @@
 import type { Metadata } from "next";
-import Clients from "@/components/Clients";
-import ArrowLink from "@/components/ArrowLink";
+import ClientsSection from "@/components/ClientsSection";
 import ButtonLink from "@/components/ButtonLink";
 import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import PortraitSection from "@/components/PortraitSection";
-import RatesList from "@/components/RatesList";
+import RatesSection from "@/components/RatesSection";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
 import heroArt from "@/assets/art/SAAM-1971.170_1.jpg";
-import korrektoratArt from "@/assets/art/mucha-reading.jpg";
-import lektoratArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
-import abschlussArt from "@/assets/art/library.jpg";
-import {
-  allClients,
-  brand,
-  featuredClientIds,
-  featuredClients,
-} from "@/data/business";
+import { brand } from "@/data/business";
+import { serviceSections } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { slugify } from "@/lib/slug";
 import { alternatesFor } from "@/lib/site";
-
-const sortByName = <T extends { name: string }>(list: T[]) =>
-  [...list].sort((a, b) => a.name.localeCompare(b.name, "de"));
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await getLocale();
@@ -33,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: header.nav.editing,
     description: editing.meta.description,
     keywords: editing.meta.keywords,
-    alternates: alternatesFor(lang, "/editing"),
+    alternates: alternatesFor(lang, "/lektorat"),
     openGraph: {
       title: header.nav.editing,
       description: editing.meta.description,
@@ -42,17 +31,20 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function EditingPage() {
-  const { header, common, editing, courses, cta } = await getDictionary();
-  const { clients: clientsText, services, rates } = editing;
+  const [lang, { header, common, editing, courses, cta }] = await Promise.all([
+    getLocale(),
+    getDictionary(),
+  ]);
+  const { services } = editing;
 
-  // Artwork per service, in the dictionary's item order
+  // Artwork and page URL per service, in the dictionary's item order
   // (Korrektorat, Lektorat, Abschlussarbeiten).
-  const serviceArt = [
-    { image: korrektoratArt, imageClassName: "object-[50%_32%]" },
-    { image: lektoratArt, imageClassName: "object-[50%_40%]" },
-    { image: abschlussArt, imageClassName: "object-[60%_50%]" },
-  ];
-  const serviceItems = services.items.map((item, i) => ({ ...item, ...serviceArt[i] }));
+  const serviceItems = services.items.map((item, i) => {
+    // The French/English drafts may list more services than the German page has URLs for.
+    const meta = serviceSections.editing[i];
+    if (!meta) return item;
+    return { ...item, image: meta.image, imageClassName: meta.imageClassName, href: `/${lang}/lektorat/${meta.slug}` };
+  });
 
   return (
     <main className="flex flex-1 flex-col editing">
@@ -97,41 +89,9 @@ export default async function EditingPage() {
       <PortraitSection />
 
       {/* Trust proof follows the portrait, as in the manuscript. */}
-      <section
-        id="clients"
-        aria-label={clientsText.title}
-        className="scroll-mt-16 editing__clients"
-      >
-        <div className="page-x pt-4 pb-3 md:pt-5">
-          <Clients
-            heading={clientsText.title}
-            featured={sortByName(featuredClients)}
-            others={sortByName(
-              allClients.filter(
-                (c) => !(featuredClientIds as readonly string[]).includes(c.id),
-              ),
-            )}
-            showAllLabel={clientsText.showAll}
-            showLessLabel={clientsText.showLess}
-            externalLabel={clientsText.external}
-            previousLabel={clientsText.previous}
-            nextLabel={clientsText.next}
-          />
-        </div>
-      </section>
+      <ClientsSection />
 
-      <Section
-        id="rates"
-        title={rates.title}
-        tone="surface"
-        aside={<RatesList rows={rates.rows} />}
-      >
-        <p className="font-sans max-md:leading-[1.6] editing__rates-intro">{rates.intro}</p>
-        <p className="font-sans text-sm max-md:leading-[1.6] editing__rates-note">{rates.note}</p>
-        <p className="editing__rates-cta">
-          <ArrowLink href="#contact">{cta.requestEditing}</ArrowLink>
-        </p>
-      </Section>
+      <RatesSection section="editing" />
 
       <ContactSection inquiryLabel={cta.requestEditing} defaultService="editing" />
     </main>

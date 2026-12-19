@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { Caladea, Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 import { lang } from "next/root-params";
+import JsonLd from "@/components/JsonLd";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import { getDictionary } from "@/lib/dictionaries";
+import { localBusiness } from "@/lib/structured-data";
 import { locales } from "@/lib/locales";
 import { indexableLocales, isIndexable, siteUrl } from "@/lib/site";
 import "../globals.css";
@@ -41,6 +44,7 @@ export function generateStaticParams() {
 }
 
 export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
+  const { meta } = await getDictionary();
   return (
     <html
       lang={await lang()}
@@ -48,6 +52,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       className={`${title.variable} ${body.variable} ${logoFont.variable} h-full antialiased site`}
     >
       <body className="min-h-full flex flex-col site__body">
+        <JsonLd data={localBusiness(await lang(), meta.description)} />
         {children}
         <WhatsAppButton />
       </body>

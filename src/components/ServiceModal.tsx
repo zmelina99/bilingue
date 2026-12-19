@@ -1,7 +1,7 @@
 "use client";
 
 import Image, { type StaticImageData } from "next/image";
-import { useId, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import ArrowLink from "@/components/ArrowLink";
 import ButtonLink from "@/components/ButtonLink";
 import { CONTACT_HREF, goToContactForm } from "@/lib/contact-anchor";
@@ -26,6 +26,9 @@ type Props = {
   closeLabel: string;
   /** Contact target (same-page hash). */
   contactHref?: string;
+  /** The service's own page. The trigger is a real link to it (crawlable, opens in a new tab on
+   *  middle-click); a plain click opens the dialog and shows this URL in the address bar. */
+  href: string;
 };
 
 // One reusable native <dialog>, rendered once per service card. Owns its own
@@ -46,25 +49,78 @@ export default function ServiceModal({
   inquiryLabel,
   closeLabel,
   contactHref = CONTACT_HREF,
+  href,
 }: Props) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
-  const open = () => dialogRef.current?.showModal();
+  // The dialog has its own history entry (the service URL), so Back closes it
+  // and Forward reopens it. `pushed` = the entry is ours and still current;
+  // `awaitingBack` = we called history.back() and wait for its popstate.
+  const pushed = useRef(false);
+  const awaitingBack = useRef(false);
+  const contactPending = useRef(false);
+
+  const show = () => {
+    const dialog = dialogRef.current;
+    if (!dialog || dialog.open) return;
+    dialog.showModal();
+    pushed.current = true;
+  };
+
+  const open = (e: React.MouseEvent) => {
+    // Modified clicks (new tab/window) follow the real link to the service page.
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    show();
+    window.history.pushState(null, "", href);
+  };
+
   const close = () => dialogRef.current?.close();
+
+  // Fires for every way of closing (button, Escape, backdrop, Back).
+  const onClosed = () => {
+    if (!pushed.current) return;
+    pushed.current = false;
+    awaitingBack.current = true;
+    window.history.back();
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      if (pushed.current) {
+        // Back while open: the entry is already gone, just close.
+        pushed.current = false;
+        dialogRef.current?.close();
+      } else if (awaitingBack.current) {
+        awaitingBack.current = false;
+        if (contactPending.current) {
+          contactPending.current = false;
+          // After the router has restored the scroll position of the list page.
+          window.setTimeout(() => goToContactForm(), 150);
+        }
+      } else if (window.location.pathname === href) {
+        // Forward onto the service URL: reopen.
+        show();
+      }
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, [href]);
 
   // Close (focus returns to the trigger), then scroll to and focus the contact section.
   const goToContact = (e: React.MouseEvent) => {
     if (contactHref !== CONTACT_HREF) return;
     e.preventDefault();
+    contactPending.current = pushed.current;
     close();
-    requestAnimationFrame(() => goToContactForm());
+    if (!contactPending.current) requestAnimationFrame(() => goToContactForm());
   };
 
   return (
     <>
-      <button
-        type="button"
+      <a
+        href={href}
         onClick={open}
         aria-haspopup="dialog"
         aria-label={`${triggerLabel}: ${title}`}
@@ -77,11 +133,12 @@ export default function ServiceModal({
         >
           &rarr;
         </span>
-      </button>
+      </a>
 
       <dialog
         ref={dialogRef}
         aria-labelledby={titleId}
+        onClose={onClosed}
         // Clicks on the ::backdrop target the <dialog> itself; the panel fills it.
         onClick={(e) => {
           if (e.target === e.currentTarget) close();

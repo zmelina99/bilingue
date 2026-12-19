@@ -1,17 +1,14 @@
 import type { Metadata } from "next";
-import ArrowLink from "@/components/ArrowLink";
 import ButtonLink from "@/components/ButtonLink";
 import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import PortraitSection from "@/components/PortraitSection";
-import RatesList from "@/components/RatesList";
+import RatesSection from "@/components/RatesSection";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
 import heroArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
-import deutschArt from "@/assets/art/ancher-reading.jpg";
-import franzoesischArt from "@/assets/art/chapbook.jpg";
-import konversationArt from "@/assets/art/tea-conversation.jpg";
 import { brand } from "@/data/business";
+import { serviceSections } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { slugify } from "@/lib/slug";
 import { alternatesFor } from "@/lib/site";
@@ -24,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: header.nav.courses,
     description: courses.meta.description,
     keywords: courses.meta.keywords,
-    alternates: alternatesFor(lang, "/courses"),
+    alternates: alternatesFor(lang, "/sprachcoaching"),
     openGraph: {
       title: header.nav.courses,
       description: courses.meta.description,
@@ -33,16 +30,19 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CoursesPage() {
-  const { header, common, courses, cta } = await getDictionary();
-  const { offer, rates } = courses;
+  const [lang, { header, common, courses, cta }] = await Promise.all([
+    getLocale(),
+    getDictionary(),
+  ]);
+  const { offer } = courses;
 
-  // Artwork per service, in the dictionary's item order
+  // Artwork and page URL per service, in the dictionary's item order
   // (German lessons, French lessons, conversation courses).
-  const offerArt = [deutschArt, franzoesischArt, konversationArt];
-  const offerItems = offer.items.map((item, i) => ({
-    ...item,
-    image: offerArt[i],
-  }));
+  const offerItems = offer.items.map((item, i) => {
+    const meta = serviceSections.courses[i];
+    if (!meta) return item;
+    return { ...item, image: meta.image, href: `/${lang}/sprachcoaching/${meta.slug}` };
+  });
 
   return (
     <main className="flex flex-1 flex-col courses">
@@ -85,18 +85,7 @@ export default async function CoursesPage() {
 
       <PortraitSection />
 
-      <Section
-        id="rates"
-        title={rates.title}
-        tone="surface"
-        aside={<RatesList rows={rates.rows} />}
-      >
-        <p className="font-sans max-md:leading-[1.6] courses__rates-intro">{rates.intro}</p>
-        <p className="font-sans text-sm max-md:leading-[1.6] courses__rates-note">{rates.note}</p>
-        <p className="courses__rates-cta">
-          <ArrowLink href="#contact">{cta.requestLessons}</ArrowLink>
-        </p>
-      </Section>
+      <RatesSection section="courses" />
 
       <ContactSection inquiryLabel={cta.requestLessons} defaultService="coaching" />
     </main>

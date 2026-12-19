@@ -13,7 +13,7 @@ type Props = {
 export default function LanguageSwitcher({ current, label, names }: Props) {
   const pathname = usePathname();
 
-  // Keep the current page, swap only the locale prefix: /fr/courses -> /de/courses
+  // Keep the current page, swap only the locale prefix: /fr/sprachcoaching -> /de/sprachcoaching
   const hrefFor = (locale: Locale) =>
     pathname.replace(/^\/[^/]+/, `/${locale}`);
 

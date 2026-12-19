@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { allServicePaths } from "@/data/services";
 import { defaultLocale, locales } from "./locales";
 
 // Public origin used for canonical, hreflang and sitemap URLs. Set
@@ -16,8 +17,9 @@ export const isIndexable = process.env.SITE_INDEXING === "true";
 export const indexableLocales: readonly string[] = ["de"];
 
 // Every page exists under the same path in each locale ("" = home).
-export const pagePaths = ["", "/courses", "/editing"] as const;
-export type PagePath = (typeof pagePaths)[number];
+// Includes one page per service (/sprachcoaching/deutschunterricht, …).
+export const pagePaths: string[] = ["", "/sprachcoaching", "/lektorat", ...allServicePaths];
+export type PagePath = string;
 
 // Reciprocal hreflang set (+ x-default → German) for one page.
 export const languageAlternates = (path: PagePath) => ({

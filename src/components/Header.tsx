@@ -8,7 +8,7 @@ import { getDictionary, getLocale } from "@/lib/dictionaries";
 const SHOW_LANGUAGE_SWITCHER = false;
 
 // One header for every page. `contactHref` defaults to the #contact
-// section on every service page; the landing page passes /{lang}/courses#contact.
+// section on every service page; the landing page passes /{lang}/sprachcoaching#contact.
 export default async function Header({
   contactHref = "#contact",
   className = "bg-background",
@@ -19,8 +19,8 @@ export default async function Header({
   const lang = await getLocale();
   const { header, common } = await getDictionary();
   const items = [
-    { href: `/${lang}/courses`, label: header.nav.courses },
-    { href: `/${lang}/editing`, label: header.nav.editing },
+    { href: `/${lang}/sprachcoaching`, label: header.nav.courses },
+    { href: `/${lang}/lektorat`, label: header.nav.editing },
   ];
 
   return (

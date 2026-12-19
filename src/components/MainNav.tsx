@@ -15,7 +15,7 @@ export default function MainNav({ label, items }: Props) {
     <nav aria-label={label} className="main-nav">
       <ul className="flex items-center gap-5 lg:gap-8 main-nav__list">
         {items.map(({ href, label }) => {
-          // Section pages (e.g. /editing/rates) keep their parent tab active.
+          // Section pages (e.g. /lektorat/rates) keep their parent tab active.
           const active = pathname === href || pathname.startsWith(`${href}/`);
           return (
             <li key={href} className="main-nav__item">

@@ -25,7 +25,7 @@ export default function TermsLink({
   className?: string;
 }) {
   const pathname = usePathname();
-  const block = pathname.startsWith(`/${lang}/editing`)
+  const block = pathname.startsWith(`/${lang}/lektorat`)
     ? blocks.editing
     : blocks.courses;
   const dialogRef = useRef<HTMLDialogElement>(null);

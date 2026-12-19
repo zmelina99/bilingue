@@ -11,6 +11,8 @@ type ServiceItem = {
   imageAlt?: string;
   /** Extra classes for the artwork (e.g. object position for tall images). */
   imageClassName?: string;
+  /** The service's own page (the modal's URL). */
+  href?: string;
   /** Extended copy shown in the "learn more" modal. */
   details?: { paragraphs: string[]; bullets?: string[] };
 };
@@ -62,7 +64,7 @@ export default function ServiceList({
             <p className="mt-3 flex-1 leading-relaxed text-foreground/70 service-list__body">
               {item.body}
             </p>
-            {learnMoreLabel && modal && item.details && (
+            {learnMoreLabel && modal && item.details && item.href && (
               <ServiceModal
                 label={modal.label}
                 title={item.title}
@@ -70,6 +72,7 @@ export default function ServiceList({
                 imageAlt={item.imageAlt}
                 paragraphs={item.details.paragraphs}
                 bullets={item.details.bullets}
+                href={item.href}
                 triggerLabel={learnMoreLabel}
                 questionsTitle={modal.questionsTitle}
                 cta={modal.cta}
@@ -92,12 +95,13 @@ export default function ServiceList({
             <p className="mt-3 max-w-xl leading-relaxed text-foreground/70 service-list__body">
               {item.body}
             </p>
-            {learnMoreLabel && modal && item.details && (
+            {learnMoreLabel && modal && item.details && item.href && (
               <ServiceModal
                 label={modal.label}
                 title={item.title}
                 paragraphs={item.details.paragraphs}
                 bullets={item.details.bullets}
+                href={item.href}
                 triggerLabel={learnMoreLabel}
                 questionsTitle={modal.questionsTitle}
                 cta={modal.cta}
