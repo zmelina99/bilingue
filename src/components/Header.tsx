@@ -5,6 +5,8 @@ import MainNav from "@/components/MainNav";
 import MobileMenu from "@/components/MobileMenu";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 
+const SHOW_LANGUAGE_SWITCHER = false;
+
 // One header for every page. `contactHref` defaults to the #contact
 // section on every service page; the landing page passes /{lang}/courses#contact.
 export default async function Header({
@@ -31,11 +33,14 @@ export default async function Header({
           <MainNav label={header.nav.label} items={items} />
         </div>
         <div className="flex items-center gap-4 md:gap-6 header__actions">
-          <LanguageSwitcher
-            current={lang}
-            label={header.languageSwitcher}
-            names={header.languages}
-          />
+          {/* Hidden until the French and English translations exist. */}
+          {SHOW_LANGUAGE_SWITCHER && (
+            <LanguageSwitcher
+              current={lang}
+              label={header.languageSwitcher}
+              names={header.languages}
+            />
+          )}
           <span className="hidden md:block header__contact">
             <ButtonLink
               href={contactHref}

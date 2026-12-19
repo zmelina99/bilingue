@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Clients from "@/components/Clients";
 import ArrowLink from "@/components/ArrowLink";
 import ButtonLink from "@/components/ButtonLink";
@@ -9,8 +8,10 @@ import PortraitSection from "@/components/PortraitSection";
 import RatesList from "@/components/RatesList";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
-import heroArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
-import servicesArt from "@/assets/art/mucha-reading.jpg";
+import heroArt from "@/assets/art/SAAM-1971.170_1.jpg";
+import korrektoratArt from "@/assets/art/mucha-reading.jpg";
+import lektoratArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
+import abschlussArt from "@/assets/art/library.jpg";
 import {
   allClients,
   brand,
@@ -21,6 +22,9 @@ import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { slugify } from "@/lib/slug";
 import { alternatesFor } from "@/lib/site";
 
+const sortByName = <T extends { name: string }>(list: T[]) =>
+  [...list].sort((a, b) => a.name.localeCompare(b.name, "de"));
+
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await getLocale();
   const { header, editing } = await getDictionary();
@@ -28,6 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: header.nav.editing,
     description: editing.meta.description,
+    keywords: editing.meta.keywords,
     alternates: alternatesFor(lang, "/editing"),
     openGraph: {
       title: header.nav.editing,
@@ -37,8 +42,17 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function EditingPage() {
-  const { header, editing, cta } = await getDictionary();
+  const { header, common, editing, courses, cta } = await getDictionary();
   const { clients: clientsText, services, rates } = editing;
+
+  // Artwork per service, in the dictionary's item order
+  // (Korrektorat, Lektorat, Abschlussarbeiten).
+  const serviceArt = [
+    { image: korrektoratArt, imageClassName: "object-[50%_32%]" },
+    { image: lektoratArt, imageClassName: "object-[50%_40%]" },
+    { image: abschlussArt, imageClassName: "object-[60%_50%]" },
+  ];
+  const serviceItems = services.items.map((item, i) => ({ ...item, ...serviceArt[i] }));
 
   return (
     <main className="flex flex-1 flex-col editing">
@@ -59,47 +73,57 @@ export default async function EditingPage() {
         }))}
       />
 
+      <Section
+        id="services"
+        eyebrow={services.title}
+        title={services.headline}
+        intro={services.audience}
+        tone="surface"
+      >
+        <ServiceList
+          items={serviceItems}
+          learnMoreLabel={common.learnMore}
+          modal={{
+            label: header.nav.editing,
+            questionsTitle: courses.offer.modal.questionsTitle,
+            cta: courses.offer.modal.cta,
+            inquiryLabel: cta.requestEditing,
+            closeLabel: common.close,
+          }}
+          className="md:grid-cols-3 editing__service-list"
+        />
+      </Section>
+
       <PortraitSection />
 
-      <Section id="services" title={services.title} alignment="center" tone="surface">
-        <div className="grid-page items-start editing__services">
-          <div className="md:col-span-8 editing__services-list">
-            <ServiceList
-              items={services.items}
-              className="sm:grid-cols-2 editing__service-list"
-            />
-          </div>
-          <figure className="hidden md:block md:col-span-4 md:col-start-10 editing__figure">
-            <Image
-              src={servicesArt}
-              alt={services.imageAlt}
-              sizes="(min-width: 768px) 33vw, 100vw"
-              className="mx-auto h-auto w-full max-w-[18rem] rounded-2xl md:max-w-none editing__image"
-            />
-          </figure>
-        </div>
-        {/* Trust proof sits directly under the services it supports. */}
-        <div
-          id="clients"
-          className="mt-12 scroll-mt-24  pt-10 md:mt-16 editing__clients"
-        >
+      {/* Trust proof follows the portrait, as in the manuscript. */}
+      <section
+        id="clients"
+        aria-label={clientsText.title}
+        className="scroll-mt-16 editing__clients"
+      >
+        <div className="page-x pt-4 pb-3 md:pt-5">
           <Clients
             heading={clientsText.title}
-            featured={featuredClients}
-            others={allClients.filter(
-              (c) => !(featuredClientIds as readonly string[]).includes(c.id),
+            featured={sortByName(featuredClients)}
+            others={sortByName(
+              allClients.filter(
+                (c) => !(featuredClientIds as readonly string[]).includes(c.id),
+              ),
             )}
             showAllLabel={clientsText.showAll}
             showLessLabel={clientsText.showLess}
             externalLabel={clientsText.external}
+            previousLabel={clientsText.previous}
+            nextLabel={clientsText.next}
           />
         </div>
-      </Section>
+      </section>
 
       <Section
         id="rates"
         title={rates.title}
-        flip
+        tone="surface"
         aside={<RatesList rows={rates.rows} />}
       >
         <p className="font-sans max-md:leading-[1.6] editing__rates-intro">{rates.intro}</p>

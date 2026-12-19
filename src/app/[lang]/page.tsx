@@ -4,7 +4,6 @@ import ArrowLink from "@/components/ArrowLink";
 import ButtonLink from "@/components/ButtonLink";
 import Header from "@/components/Header";
 import library from "@/assets/art/library.jpg";
-import { brand } from "@/data/business";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { alternatesFor } from "@/lib/site";
 
@@ -28,17 +27,14 @@ export default async function Home() {
   return (
     <div className="flex min-h-dvh flex-col bg-surface home">
       <Header contactHref={`/${lang}/courses#contact`} className="bg-surface home__header" />
-      <main className="relative isolate flex flex-1 flex-col overflow-hidden home__main">
-        <section className="page-x grid-page flex-1 content-start items-center py-6 max-md:gap-y-0 sm:py-8 md:content-center home__hero">
+      <main className="relative isolate flex flex-1 flex-col md:overflow-hidden home__main">
+        <section className="page-x grid-page flex-1 content-start items-center py-6 max-md:gap-y-0 max-md:pb-12 sm:py-8 md:content-center home__hero">
           {/* Phones: title, service choices, artwork, then the longer text.
               From md up the order is title, text, choices (see `order-*`).
               Below md this wrapper is display: contents, so its children and
               the single artwork <figure> share one column ordered by `order-*`. */}
           <div className="flex flex-col max-md:contents md:col-span-6 home__content">
-            <p className="eyebrow order-1 text-base text-primary-800 sm:text-xl home__eyebrow">
-              {brand.owner}
-            </p>
-            <h1 className="order-2 mt-2 text-[1.75rem] leading-[1.1] font-semibold tracking-tight text-balance sm:mt-3 sm:text-4xl lg:text-5xl 2xl:text-6xl home__title">
+            <h1 className="order-2 heading-1 text-balance home__title">
               {hero.title}{" "}
               <span className="text-primary-800 home__title-accent">
                 {hero.accent}

@@ -27,6 +27,7 @@
 
   --font-title: var(--font-cormorant), "Cormorant Garamond", serif;
   --font-sans: var(--font-source-sans), "Source Sans 3", Arial, sans-serif;
+  --font-logo: var(--font-logo-face), "Caladea", serif;
 
   /* Motion */
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);

@@ -4,7 +4,7 @@ import logo from "@/assets/brand/logo.png";
 import { brand } from "@/data/business";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 
-// Mark + wordmark. The descriptor is part of the business name, so it stays in German.
+// Mark + wordmark. The text is part of the business name, so it stays in German.
 export default async function Logo({
   className = "",
   tone = "dark",
@@ -29,11 +29,11 @@ export default async function Logo({
         className={`logo__image h-10 w-auto transition-transform ${tone === "light" ? "brightness-0 invert" : ""} duration-500 ease-soft motion-safe:group-hover:-rotate-6`}
       />
       <span className="flex flex-col leading-none logo__text">
-        <span className={`logo__name text-2xl font-bold tracking-tight ${tone === "light" ? "text-white" : "text-foreground"}`}>
-          {brand.name}
+        <span className={`logo__name font-[family-name:var(--font-logo)] text-[20px] font-bold tracking-tight whitespace-nowrap ${tone === "light" ? "text-white" : "text-foreground"}`}>
+          {brand.name}. {brand.tagline}
         </span>
-        <span className={`logo__descriptor mt-1.5 hidden text-[0.625rem] tracking-[0.18em] whitespace-nowrap uppercase lg:block ${tone === "light" ? "text-white/60" : "text-secondary"}`}>
-          {brand.descriptor}
+        <span className={`logo__descriptor mt-[6px] block font-[family-name:var(--font-logo)] text-[10px] font-normal tracking-[0.08em] whitespace-nowrap uppercase ${tone === "light" ? "text-white/60" : "text-secondary"}`}>
+          {brand.owner}
         </span>
       </span>
     </Link>

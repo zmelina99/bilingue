@@ -34,7 +34,7 @@
     "meta": {
       "description": "Private lessons and tutoring in German and French: individual lessons, lessons for two, small groups and conversation."
     },
-    "imageAlt": "A young person reading a book by lamplight, leaning on a table (engraving)",
+    "imageAlt": "Two women at a table, one reading a book (painting)",
     "offer": {
       "title": "What I offer",
       "modal": {
@@ -114,23 +114,21 @@
         }
       ],
       "note": "For a level assessment I am happy to provide rates on request."
-    },
-    "terms": {
-      "title": "T&Cs",
-      "pending": "Terms and conditions to follow."
     }
   },
   "editing": {
     "meta": {
       "description": "Proofreading, editing, rewriting and post-editing of German and French texts, translations and academic theses."
     },
-    "imageAlt": "Two women at a table, one reading a book (painting)",
+    "imageAlt": "A young person reading a book by lamplight, leaning on a table (engraving)",
     "clients": {
       "title": "Trusted by",
       "subtitle": "From B to W",
       "external": "opens in a new tab",
       "showAll": "Show all clients",
-      "showLess": "Show fewer"
+      "showLess": "Show fewer",
+      "previous": "Previous",
+      "next": "Next"
     },
     "services": {
       "title": "Services",
@@ -176,22 +174,6 @@
         }
       ],
       "note": "For extensive jobs I am happy to provide rates on request."
-    },
-    "terms": {
-      "title": "T&Cs",
-      "items": [
-        "Unless otherwise agreed, the price for the service provided is based on the terms published on www.bilingue.ch at the time of the order.",
-        "Invoicing takes place after delivery, as a rule with an invoice sent by post. It is payable without deductions within 30 days.",
-        "If the client cancels the order, the work already carried out must be paid for.",
-        "Unless otherwise agreed, the contractor may call on third parties to fulfil the order.",
-        "Data and information provided by the client are treated confidentially. The contractor also obliges any third parties involved to maintain confidentiality.",
-        "Texts are processed with the greatest care. Should the client nevertheless find defects, they must notify the contractor in writing. Complaints are accepted up to 14 days after invoicing; after that, the service is deemed accepted.",
-        "In the case of demonstrable intent or gross negligence, compensation in kind is provided up to the value of the order received. Further claims are excluded. Complaints about parts or partial deliveries do not entitle the client to complain about the entire delivery.",
-        "Agreed deadlines will be met. However, the contractor is not liable for delays due to force majeure.",
-        "The contractor accepts no liability for commercial or legal consequences arising from the use of their work.",
-        "Texts and data are transmitted between client and contractor at the client's risk.",
-        "By placing an order, the client confirms that they have read and accepted these general terms and conditions."
-      ]
     }
   },
   "portrait": {
@@ -260,5 +242,8 @@
       "service": "Please choose a subject.",
       "message": "Please write a message."
     }
+  },
+  "terms": {
+    "short": "T&Cs"
   }
 }

@@ -115,7 +115,7 @@ export default function ServiceModal({
               </p>
               <h2
                 id={titleId}
-                className="mt-3 font-title text-3xl font-semibold leading-tight md:text-4xl service-modal__title"
+                className="mt-3 heading-3 service-modal__title"
               >
                 {title}
               </h2>
@@ -149,7 +149,7 @@ export default function ServiceModal({
           </div>
 
           <div className="mt-8 flex flex-col gap-4 border-t border-foreground/10 pt-6 sm:flex-row sm:items-center sm:justify-between service-modal__footer">
-            <p className="font-title text-xl font-semibold service-modal__questions">
+            <p className="heading-4 service-modal__questions">
               {questionsTitle}
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3 service-modal__actions">

@@ -78,8 +78,16 @@
   text-transform: uppercase;
 }
 
+/* Heading scale — use these instead of per-component sizes.
+   hero: page hero H1 · 1: landing H1 · 2: section titles ·
+   3: compact titles (collapsible sections, clients, modals) · 4: card/group titles. */
+@utility heading-hero {
+  @apply font-title leading-[1.02] font-semibold tracking-tight;
+  font-size: clamp(2.5rem, 6vw, 5.25rem);
+}
+
 @utility heading-1 {
-  @apply font-title text-5xl leading-[1.04] font-semibold tracking-tight md:text-6xl lg:text-7xl;
+  @apply font-title text-[2.25rem] leading-[1.1] font-semibold tracking-tight sm:text-4xl lg:text-5xl 2xl:text-6xl;
 }
 
 @utility heading-2 {
@@ -87,6 +95,10 @@
 }
 
 @utility heading-3 {
+  @apply font-title text-2xl leading-tight font-semibold tracking-tight md:text-3xl;
+}
+
+@utility heading-4 {
   @apply font-title text-xl leading-snug font-semibold md:text-2xl;
 }
 
@@ -140,15 +152,6 @@ html:has(dialog[open]:modal) {
   overflow: hidden;
 }
 
-/* Service select: the disabled empty option is the placeholder. It is only
-   shown while focused; at rest the floating label sits in its place. */
-.contact-form__select:invalid:not(:focus) {
-  color: transparent;
-}
-.contact-form__select option {
-  color: var(--foreground);
-}
-
 /* Contact banner: fades the lower part of the artwork into the form's
    --color-surface in small eased steps, so it never reads as a band. */
 .contact__fade {
@@ -194,3 +197,11 @@ display: flex;
     font-size: 1rem;
     margin-top: -.5rem;
 }} */
+
+/* Tailwind v4 resets buttons to the default cursor: restore the pointer. */
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+summary,
+select {
+  cursor: pointer;
+}

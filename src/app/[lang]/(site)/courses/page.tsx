@@ -7,7 +7,7 @@ import PortraitSection from "@/components/PortraitSection";
 import RatesList from "@/components/RatesList";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
-import heroArt from "@/assets/art/SAAM-1971.170_1.jpg";
+import heroArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
 import deutschArt from "@/assets/art/ancher-reading.jpg";
 import franzoesischArt from "@/assets/art/chapbook.jpg";
 import konversationArt from "@/assets/art/tea-conversation.jpg";
@@ -23,6 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: header.nav.courses,
     description: courses.meta.description,
+    keywords: courses.meta.keywords,
     alternates: alternatesFor(lang, "/courses"),
     openGraph: {
       title: header.nav.courses,
@@ -61,7 +62,13 @@ export default async function CoursesPage() {
         }))}
       />
 
-      <Section id="offer" title={offer.title} tone="surface">
+      <Section
+        id="offer"
+        eyebrow={offer.title}
+        title={offer.headline}
+        intro={offer.audience}
+        tone="surface"
+      >
         <ServiceList
           items={offerItems}
           learnMoreLabel={common.learnMore}

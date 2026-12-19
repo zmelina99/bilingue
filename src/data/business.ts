@@ -3,7 +3,8 @@
 
 export const brand = {
   name: "Bilingue",
-  descriptor: "Sprachcoaching & Lektorat",
+  // Header logo: "Bilingue. Sprachen & mehr" over the owner's name.
+  tagline: "Sprachen & mehr",
   owner: "Danielle Lerch Süess",
 };
 
@@ -42,9 +43,19 @@ export const allClients: Client[] = [
   },
   { id: "center-parcs", name: "Center Parcs" },
   { id: "chantelle", name: "Chantelle", url: "https://chantelle.com" },
-  { id: "circus-knie", name: "Circus Knie", url: "https://www.knie.ch" },
+  {
+    id: "circus-knie",
+    name: "Circus Knie",
+    url: "https://www.knie.ch",
+    logo: { src: "/clients/circus-knie.svg", width: 104, height: 44 },
+  },
   { id: "eterna-uhren", name: "Eterna Uhren", url: "https://www.eterna.com" },
-  { id: "fiat", name: "Fiat", url: "https://www.fiat.ch" },
+  {
+    id: "fiat",
+    name: "Fiat",
+    url: "https://www.fiat.ch",
+    logo: { src: "/clients/fiat.svg", width: 56, height: 56 },
+  },
   {
     id: "greenpeace",
     name: "Greenpeace",
@@ -68,6 +79,7 @@ export const allClients: Client[] = [
     id: "kulturmagazin-du",
     name: "Kulturmagazin «Du»",
     url: "https://www.du-magazin.com",
+    logo: { src: "/clients/du.svg", width: 72, height: 41 },
   },
   { id: "le-menu", name: "Le Menu", url: "https://lemenu.ch" },
   {
@@ -80,6 +92,7 @@ export const allClients: Client[] = [
     id: "migros-kulturprozent",
     name: "Migros-Kulturprozent",
     url: "https://www.migros-kulturprozent.ch",
+    logo: { src: "/clients/migros-kulturprozent.svg", width: 150, height: 31 },
   },
   { id: "moulinex", name: "Moulinex", url: "https://www.moulinex.ch" },
   {
@@ -94,12 +107,17 @@ export const allClients: Client[] = [
     url: "https://www.porsche-design.com",
     logo: { src: "/clients/porsche-design.svg", width: 220, height: 12 },
   },
-  { id: "ringier-romandie", name: "Ringier Romandie" },
+  {
+    id: "ringier-romandie",
+    name: "Ringier Romandie",
+    logo: { src: "/clients/ringier-romandie.svg", width: 132, height: 27 },
+  },
   { id: "rivella", name: "Rivella", url: "https://www.rivella.ch" },
   { id: "swissgrid", name: "Swissgrid", url: "https://www.swissgrid.ch" },
   {
     id: "tamedia-publications-romandes",
     name: "Tamedia Publications romandes",
+    logo: { src: "/clients/tamedia.svg", width: 132, height: 26 },
   },
   {
     id: "the-bath-shop",
@@ -126,14 +144,22 @@ export const whatsappNumber = "41792337843";
 export const whatsappHref = (message: string) =>
   `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
-// The logos displayed on the Editing page, in order. To change which brands are
-// featured, edit only this list — any id from `allClients` that has a `logo`
-// works. Every other client stays in `allClients` above, ready to be reviewed.
+// The main clients (highlighted in the manuscript), shown as a logo grid on the
+// Editing page. A client without a `logo` file is set as a typographic
+// wordmark until its logo is supplied. All other clients appear as text only
+// under "show all". The page sorts both groups alphabetically.
 export const featuredClientIds = [
   "betty-bossi",
-  "porsche-design",
-  "ikea",
+  "circus-knie",
+  "fiat",
   "greenpeace",
+  "ikea",
+  "kulturmagazin-du",
+  "migros-kulturprozent",
+  "philips",
+  "ringier-romandie",
+  "tamedia-publications-romandes",
+  "tissot",
 ] as const;
 
 // The featured clients resolved to their full records, in the order above.

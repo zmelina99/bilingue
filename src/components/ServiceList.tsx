@@ -9,6 +9,8 @@ type ServiceItem = {
   /** Editorial artwork shown on top of the card (card variant only). */
   image?: StaticImageData;
   imageAlt?: string;
+  /** Extra classes for the artwork (e.g. object position for tall images). */
+  imageClassName?: string;
   /** Extended copy shown in the "learn more" modal. */
   details?: { paragraphs: string[]; bullets?: string[] };
 };
@@ -50,11 +52,11 @@ export default function ServiceList({
                   alt={item.imageAlt ?? ""}
                   fill
                   sizes="(min-width: 768px) 33vw, 100vw"
-                  className="object-cover transition-transform duration-500 ease-soft motion-safe:group-hover:scale-[1.02] service-list__image"
+                  className={`object-cover ${item.imageClassName ?? ""} transition-transform duration-500 ease-soft motion-safe:group-hover:scale-[1.02] service-list__image`}
                 />
               </div>
             </Reveal>
-            <h3 className="mt-5 font-title text-2xl font-semibold leading-tight service-list__title">
+            <h3 className="mt-5 heading-4 service-list__title">
               {item.title}
             </h3>
             <p className="mt-3 flex-1 leading-relaxed text-foreground/70 service-list__body">
@@ -86,10 +88,23 @@ export default function ServiceList({
               aria-hidden
               className="absolute -top-px left-0 h-0.5 w-0 bg-primary-800 transition-[width] duration-500 ease-soft group-hover:w-full group-focus-within:w-full service-list__rule"
             />
-            <h3 className="text-2xl font-semibold service-list__title">{item.title}</h3>
+            <h3 className="heading-4 service-list__title">{item.title}</h3>
             <p className="mt-3 max-w-xl leading-relaxed text-foreground/70 service-list__body">
               {item.body}
             </p>
+            {learnMoreLabel && modal && item.details && (
+              <ServiceModal
+                label={modal.label}
+                title={item.title}
+                paragraphs={item.details.paragraphs}
+                bullets={item.details.bullets}
+                triggerLabel={learnMoreLabel}
+                questionsTitle={modal.questionsTitle}
+                cta={modal.cta}
+                inquiryLabel={modal.inquiryLabel}
+                closeLabel={modal.closeLabel}
+              />
+            )}
           </li>
         ),
       )}

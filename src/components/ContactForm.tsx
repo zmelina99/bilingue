@@ -28,13 +28,14 @@ const isField = (v: string): v is Field => (fields as string[]).includes(v);
 // The visible border is drawn by the notched <fieldset> in `Control`; the
 // control keeps a transparent 1px border so its size is unchanged.
 const field =
-  "block w-full rounded-md border border-transparent bg-surface px-3 py-3 font-sans text-base text-foreground outline-none contact-form__input";
+  "block w-full rounded-md border border-transparent bg-surface px-3 pt-[22px] pb-1.5 font-sans text-base text-foreground outline-none contact-form__input";
 
 /**
- * Outlined field with a floating label: a real <label> that rests inside the
- * control and floats onto the top border, plus an aria-hidden fieldset/legend
- * that cuts a notch in the border behind it (works on any background).
- * States come from CSS variants in globals.css (cf-float, cf-focus, ...).
+ * Outlined field whose label acts as the placeholder: a real <label> resting
+ * in the empty box that moves up, small, to the top of the box (the user's text
+ * stays below it) once the field is focused or filled. The border is an
+ * aria-hidden fieldset drawn over the control (states from the CSS variants in
+ * globals.css: cf-float, cf-hover, cf-focus, cf-invalid).
  */
 function Control({
   id,
@@ -44,26 +45,21 @@ function Control({
 }: {
   id: string;
   label: string;
-  /** Textarea: the resting label sits on the first line, not centered. */
+  /** Textarea: the resting label sits on the first line, not centred. */
   multiline?: boolean;
   children: ReactNode;
 }) {
-  const motion = "duration-200 ease-out motion-reduce:transition-none";
   return (
     <div className="relative contact-form__control">
       {children}
       <fieldset
         aria-hidden
-        className={`pointer-events-none absolute inset-x-0 -top-[5px] bottom-0 m-0 min-w-0 rounded-md border border-neutral-300 px-2 text-left transition-colors ${motion} cf-hover:border-neutral-400 cf-focus:border-2 cf-focus:border-primary-800 cf-invalid:border-2 cf-invalid:border-red-700 contact-form__outline`}
-      >
-        <legend className="invisible float-none h-[11px] w-auto max-w-[0.01px] overflow-hidden p-0 text-xs font-medium whitespace-nowrap transition-[max-width] duration-[50ms] cf-float:max-w-full cf-float:duration-100 cf-float:delay-[50ms] contact-form__notch">
-          <span className="inline-block px-1">{label}</span>
-        </legend>
-      </fieldset>
+        className="pointer-events-none absolute inset-0 m-0 min-w-0 rounded-md border border-neutral-300 p-0 transition-colors duration-200 ease-out motion-reduce:transition-none cf-hover:border-neutral-400 cf-focus:border-2 cf-focus:border-primary-800 cf-invalid:border-2 cf-invalid:border-red-700 contact-form__outline"
+      />
       <label
         id={`${id}-label`}
         htmlFor={id}
-        className={`pointer-events-none absolute left-3 max-w-[calc(100%-1.5rem)] truncate text-base leading-6 font-medium text-secondary transition-[top,translate,font-size,line-height,color] ${motion} ${multiline ? "top-3" : "top-1/2 -translate-y-1/2"} cf-float:top-0 cf-float:-translate-y-1/2 cf-float:text-xs cf-float:leading-4 cf-filled:text-foreground cf-focus:text-primary-800 cf-invalid:text-red-800 contact-form__label`}
+        className={`pointer-events-none absolute left-3 max-w-[calc(100%-1.5rem)] truncate text-base leading-6 font-normal text-secondary transition-[top,translate,font-size,line-height,color] duration-200 ease-out motion-reduce:transition-none ${multiline ? "top-[22px]" : "top-1/2 -translate-y-1/2"} cf-float:top-1.5 cf-float:translate-y-0 cf-float:text-xs cf-float:leading-4 cf-float:font-medium cf-focus:text-primary-800 cf-invalid:text-red-800 contact-form__label`}
       >
         {label}
       </label>
@@ -251,15 +247,15 @@ export default function ContactForm({
 
   return (
     <div className="contact-form-wrap">
-      <div className="-mt-2 grid grid-cols-1 gap-y-10 md:grid-cols-[minmax(0,2fr)_1px_minmax(0,1fr)] md:gap-x-10 lg:gap-x-14 contact-form__layout">
+      <div className="-mt-2 grid grid-cols-1 gap-y-10 md:grid-cols-[minmax(0,1fr)_1px_auto] md:gap-x-8 contact-form__layout">
         {status === "success" ? (
           <div
             ref={successRef}
             role="status"
             tabIndex={-1}
-            className="outline-none contact-form contact-form--success"
+            className="outline-none md:max-w-[651px] contact-form contact-form--success"
           >
-            <p className="font-title text-3xl leading-tight font-semibold text-primary-800 md:text-4xl">
+            <p className="heading-3 text-primary-800">
               {t.successTitle}
             </p>
             <p className="mt-3 text-lg">{t.successBody}</p>
@@ -285,7 +281,7 @@ export default function ContactForm({
             onInput={onInput}
             onBlur={onBlur}
             aria-label={t.title}
-            className="contact-form"
+            className="md:max-w-[651px] contact-form"
           >
             <div className="grid grid-cols-1 gap-x-6 gap-y-7 md:grid-cols-2 contact-form__grid">
               <div className="contact-form__field contact-form__field--name">
@@ -428,9 +424,9 @@ export default function ContactForm({
           <>
             <div
               aria-hidden
-              className="hidden bg-black/10 md:block contact-form__divider"
+              className="hidden bg-black/10 md:-mt-[59px] md:block contact-form__divider"
             />
-            <aside className="border-t border-black/10 pt-8 md:border-t-0 md:pt-0 contact-form__aside">
+            <aside className="border-t border-black/10 pt-8 md:-mt-[59px] md:border-t-0 md:pt-0 contact-form__aside">
               {aside}
             </aside>
           </>

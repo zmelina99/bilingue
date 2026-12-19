@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Bilingue · Sprachcoaching & Lektorat",
-    "description": "Privatunterricht und Nachhilfe in Deutsch und Französisch, Lektorat von Abschlussarbeiten"
+    "title": "Bilingue. Sprachen & mehr",
+    "description": "Coaching in Deutsch und Französisch, Lektorat von Abschlussarbeiten."
   },
   "header": {
     "homeLabel": "Startseite",
@@ -14,27 +14,73 @@
     "nav": {
       "label": "Hauptnavigation",
       "courses": "Sprachcoaching",
-      "editing": "Lektorat"
+      "editing": "Lektorat",
+      "about": "Über mich"
     },
     "menu": "Menü"
   },
   "common": {
     "contact": "Kontakt",
-    "termsSubtitle": "Allgemeine Geschäftsbedingungen",
+    "termsSubtitle": "Allgemeine Geschäftsbedingungen (AGB)",
     "learnMore": "Mehr erfahren",
     "close": "Schliessen"
   },
   "hero": {
-    "title": "Privatunterricht und Nachhilfe in Deutsch und Französisch,",
-    "accent": "Lektorat von Abschlussarbeiten",
-    "body": "Weil hinter Bilingue eine perfekt zweisprachige Sprachen- und Textspezialistin steht, die deine Sprachkenntnisse à jour hält und deine Bachelorarbeit oder Masterarbeit in Form bringt, sei es grammatisch, stilistisch oder inhaltlich. Als Lektorin bin ich auch die ideale Partnerin für alle Unternehmen und Verlage, die in der Westschweiz kommunizieren.",
+    "title": "Coaching in Deutsch und Französisch,",
+    "accent": "Lektorat von Abschlussarbeiten.",
+    "body": "Weil hinter Bilingue eine perfekt zweisprachige Sprachen- und Textspezialistin steht, die Ihre Sprachkenntnisse à jour hält sowie Ihre Bachelor- und Masterarbeiten in Form bringt. Als Lektorin bin ich auch die ideale Partnerin für alle Unternehmen und Verlage, die in der Westschweiz kommunizieren.",
     "imageAlt": "Drei Männer in einer Bibliothek lesen gemeinsam eine Zeitung (Illustration)"
   },
   "courses": {
     "meta": {
-      "description": "Privatunterricht und Nachhilfe in Deutsch und Französisch: Einzelunterricht, Unterricht zu zweit, Kleingruppen und Konversation."
+      "description": "Deutsch- und Französischunterricht im Aeugstertal. Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats.",
+      "keywords": [
+        "Sprachcoaching",
+        "Sprachcoachin",
+        "Sprachkurse",
+        "Sprachunterricht",
+        "Nachhilfe",
+        "Nachhilfeunterricht",
+        "Nachhilfelehrerin",
+        "Privatunterricht",
+        "Einzelunterricht",
+        "Gruppenunterricht",
+        "Deutsch",
+        "Deutschunterricht",
+        "Deutschkurs",
+        "Französisch",
+        "Französischunterricht",
+        "Französischkurs",
+        "Konversation",
+        "Konversationskurs",
+        "Aussprache",
+        "Textverständnis",
+        "Leseverständnis",
+        "Wortschatz",
+        "Wortschatzerweiterung",
+        "Prüfungsvorbereitung",
+        "Aeugstertal",
+        "Aeugst am Albis",
+        "Affoltern am Albis",
+        "Schüler",
+        "Schülerinnen",
+        "Unterstufe",
+        "Mittelstufe",
+        "Oberstufe",
+        "Gymnasialstufe",
+        "Langgymnasium",
+        "Kurzgymnasium",
+        "Matura",
+        "Maturitätsprüfung",
+        "Erwachsene",
+        "Expats",
+        "Einbürgerung",
+        "Rechtschreibung",
+        "Grammatik",
+        "Satzlehre"
+      ]
     },
-    "imageAlt": "Eine junge Person liest bei Lampenlicht ein Buch, auf einen Tisch gestützt (Illustration)",
+    "imageAlt": "Zwei Frauen an einem Tisch, eine liest in einem Buch (Gemälde)",
     "offer": {
       "title": "Was ich biete",
       "modal": {
@@ -44,168 +90,195 @@
       "items": [
         {
           "title": "Deutschunterricht",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.",
+          "body": "Mein Deutschunterricht richtet sich an Kinder, Jugendliche und Erwachsene, die Deutsch als Muttersprache oder als Zweitsprache lernen.",
           "imageAlt": "Zwei junge Frauen lesen an einem Tisch ein Buch (Gemälde, Michael Ancher, 1917)",
           "details": {
             "paragraphs": [
-              "Ob für Schule, Beruf oder Einbürgerung – ich richte den Unterricht ganz nach Ihrem Ziel und Ihrem Tempo aus.",
-              "Wir arbeiten an Grammatik, Wortschatz und Aussprache und üben das freie Sprechen in Alltags- und Berufssituationen."
-            ],
-            "bullets": [
-              "Einzel- oder Gruppenunterricht",
-              "Material auf Ihr Niveau abgestimmt",
-              "Flexible Termine, online oder vor Ort"
+              "Meine Deutschkurse sind sowohl für Erwachsene als auch für Schüler:innen der Unter- und Mittelstufe, der Ober- und Gymnasialstufe konzipiert. Als Muttersprachlerin unterstütze ich sie in den Bereichen Rechtschreibung, Grammatik, Satzlehre sowie Lese- und Textverständnis. Auf Wunsch bereite ich sie zudem auf die Zentrale Aufnahmeprüfung (ZAP) für das Lang- oder Kurzgymnasium sowie auf die Matura vor. Mein Angebot umfasst ausserdem Deutschkurse für Expats und Personen, die sich auf die Einbürgerung vorbereiten. Die Kurse finden einzeln oder in Kleingruppen, persönlich oder online statt."
             ]
           }
         },
         {
           "title": "Französischunterricht",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit in voluptate velit.",
+          "body": "Mein Französischunterricht richtet sich an Kinder, Jugendliche und Erwachsene, die Französisch als Fremdsprache lernen.",
           "imageAlt": "Jugendstil-Plakat mit einer lesenden Frau in Blau (William H. Bradley)",
           "details": {
             "paragraphs": [
-              "Als perfekt zweisprachige Sprachlehrerin begleite ich Sie vom ersten Wort bis zur sicheren Konversation.",
-              "Der Unterricht verbindet solide Grundlagen mit lebendiger Sprachpraxis – abgestimmt auf Ihren Alltag oder Ihre Arbeit."
-            ],
-            "bullets": [
-              "Für Anfänger bis Fortgeschrittene",
-              "Fokus auf Aussprache und Konversation",
-              "Vorbereitung auf Prüfungen und Diplome"
+              "Meine Französischkurse sind insbesondere für Schüler:innen der Mittel-, Ober- und Gymnasialstufe konzipiert. Als Muttersprachlerin unterstütze ich sie gezielt beim Vertiefen ihrer Grammatikkenntnisse sowie beim Training des Lese- und Textverständnisses und der Aussprache. Zudem bereite ich sie auf Wunsch auf die Maturitätsprüfung vor. Auch Französischkurse für Erwachsene gehören zu meinem Angebot. Die Kurse finden einzeln oder in Kleingruppen, persönlich oder online statt."
             ]
           }
         },
         {
           "title": "Konversationskurse",
-          "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
+          "body": "Meine Konversationskurse richten sich alle, die ihre mündlichen Sprachkenntnisse in Deutsch, Schweizerdeutsch oder Französisch verbessern möchten.",
           "imageAlt": "Zwei Frauen im Gespräch beim Tee (Gemälde, Federico Zandomeneghi, um 1892)",
           "details": {
             "paragraphs": [
-              "In entspannter Atmosphäre bringen Sie Ihre Sprachkenntnisse in Schwung und gewinnen Sicherheit im freien Sprechen.",
-              "Aktuelle Themen, Alltagssituationen und Ihre eigenen Interessen bilden den roten Faden jeder Stunde."
-            ],
-            "bullets": [
-              "Kleine Gruppen oder Einzelunterricht",
-              "Natürlicher, alltagsnaher Wortschatz",
-              "Mehr Flüssigkeit und Selbstvertrauen"
+              "Unabhängig von der gewählten Sprache orientiere ich mich am individuellen Sprachniveau sowie an den persönlichen Bedürfnissen und Interessen meiner Kursteilnehmenden. Der Gesprächsinhalt kann von Alltagssituationen, dem beruflichen Umfeld und persönlichen Interessen bis hin zu aktuellen gesellschaftlichen Themen reichen. Auch literarische Texte, Kurzgeschichten oder Zeitungsartikel können als Grundlage für die Konversation dienen. Die Kurse werden individuell gestaltet und finden persönlich oder online statt."
             ]
           }
         }
-      ]
+      ],
+      "headline": "Deutsch- und Französischunterricht im Aeugstertal.",
+      "audience": "Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats."
     },
     "rates": {
       "title": "Tarife",
-      "intro": "Meine Tarife hängen von der Art meiner Leistung ab. Immer garantiere ich jedoch für höchste Qualität und besten Service, ob ich Schüler, Erwachsene, Zugewanderte oder Einbürgerungsbewerber betreue.",
+      "intro": "Meine Tarife hängen von der Art meiner Leistung ab. Immer garantiere ich jedoch für höchste Qualität und besten Service, ob ich mit Schüler:innen oder Erwachsenen arbeite.",
       "rows": [
         {
           "label": "Einzelunterricht",
-          "value": "CHF 90.–/45 Min."
+          "value": ""
         },
         {
-          "label": "Unterricht zu zweit",
-          "value": "CHF 60.–/45 Min."
+          "label": "Unterstufe",
+          "value": "CHF 70.–/45 Min."
         },
         {
-          "label": "Kleingruppen (4–5 Schüler)",
-          "value": "CHF 40.–/50 Min."
+          "label": "Mittel-/Oberstufe",
+          "value": "CHF 90.–/60 Min."
         },
         {
-          "label": "Konversation",
-          "value": "CHF 80.–/45 Min."
+          "label": "Gymnasialstufe",
+          "value": "CHF 90.–/60 Min."
+        },
+        {
+          "label": "Gymnasialstufe",
+          "value": "CHF 120.–/90 Min."
+        },
+        {
+          "label": "Erwachsene/Konversation",
+          "value": "CHF 90.–/60 Min."
+        },
+        {
+          "label": "Gruppenunterricht",
+          "value": ""
+        },
+        {
+          "label": "2 Lernende",
+          "value": "je CHF 50.–/60 Min."
+        },
+        {
+          "label": "3–4 Lernende",
+          "value": "je CHF 40.–/60 Min."
         }
       ],
       "note": "Für eine Standortbestimmung unterbreite ich die Tarife gerne auf Anfrage."
-    },
-    "terms": {
-      "title": "AGB",
-      "pending": "AGB folgen."
     }
   },
   "editing": {
     "meta": {
-      "description": "Korrektorat, Lektorat, Rewriting und Postediting für deutsche und französische Texte, Übersetzungen und Abschlussarbeiten."
+      "description": "Damit Ihre Botschaft von A bis Z korrekt ist. Ein Angebot für Unternehmen, Verlage, Werbeagenturen, Textbüros, Studierende und andere Auftraggeber.",
+      "keywords": [
+        "Korrektorat",
+        "Lektorat",
+        "Sprachen",
+        "Deutsch",
+        "Französisch",
+        "Diplomarbeit",
+        "Abschlussarbeit",
+        "Bachelorarbeit",
+        "Masterarbeit",
+        "Korrektor",
+        "Korrektorin",
+        "Lektor",
+        "Lektorin",
+        "Grammatik",
+        "Text",
+        "Stil",
+        "Inhalt",
+        "Typografie",
+        "Werbung",
+        "Verlage",
+        "Textbüros",
+        "Studierende",
+        "lesen",
+        "lektorieren",
+        "überprüfen",
+        "kontrollieren",
+        "korrigieren"
+      ]
     },
-    "imageAlt": "Zwei Frauen an einem Tisch, eine liest in einem Buch (Gemälde)",
+    "imageAlt": "Eine junge Person liest bei Lampenlicht ein Buch, auf einen Tisch gestützt (Illustration)",
     "clients": {
-      "title": "Vertraut von",
+      "title": "Kunden",
       "subtitle": "",
       "external": "öffnet in neuem Tab",
       "showAll": "Alle Kunden anzeigen",
-      "showLess": "Weniger anzeigen"
+      "showLess": "Weniger anzeigen",
+      "previous": "Zurück",
+      "next": "Weiter"
     },
     "services": {
-      "title": "Leistungen",
+      "title": "Meine Leistungen",
       "imageAlt": "Jugendstil-Druck einer lesenden Frau in ornamentalem Rahmen (Alfons Mucha, 1901)",
       "items": [
         {
           "title": "Korrektorat",
-          "body": "Mein Korrektorat überprüft und korrigiert Ihre deutschen und französischen Texte und Übersetzungen grammatikalisch und gestalterisch: vom Manuskript über die Fahne, das Layout, das Gut zum Druck bis zur Revision. Dabei kontrolliere ich nicht nur die Orthografie, Grammatik, Interpunktion und Syntax. Ich beachte auch die Einheitlichkeit der Begriffe, entwirre Ungereimtheiten und mache mir ein Bild von der Typografie, sodass Ihre Botschaft von A bis Z korrekt ist."
+          "body": "Mein Korrektorat überprüft und korrigiert Ihre deutschen und französischen Texte und Übersetzungen grammatikalisch und gestalterisch.",
+          "imageAlt": "Jugendstil-Druck einer lesenden Frau in ornamentalem Rahmen (Alfons Mucha, 1901)",
+          "details": {
+            "paragraphs": [
+              "Die Überprüfung Ihres Textes reicht vom Manuskript über die Fahne, das Layout, das Gut zum Druck bis zur Revision. Dabei kontrolliere ich nicht nur die Orthografie, Grammatik, Interpunktion und Syntax. Ich beachte auch die Einheitlichkeit der Begriffe, entwirre Ungereimtheiten und mache mir ein Bild von der Typografie. Damit Ihre Botschaft von A bis Z korrekt ist."
+            ]
+          }
         },
         {
           "title": "Lektorat",
-          "body": "Mein Lektorat begutachtet Ihre deutschen und französischen Texte und Übersetzungen im Hinblick auf Inhalt, Stil, Tonalität, Aussagekraft und Logik. Der Text wird als ein Gesamtwerk behandelt, das bis in alle Einzelheiten stimmig sein soll. Auf Wunsch bereinige ich über die Begutachtung hinaus einzelne Sätze, ganze Passagen oder den gesamten Text."
+          "body": "Mein Lektorat begutachtet Ihre deutschen und französischen Texte und Übersetzungen im Hinblick auf Inhalt, Stil, Tonalität, Aussagekraft und Logik.",
+          "imageAlt": "Zwei Frauen an einem Tisch, eine liest in einem Buch (Gemälde, Thomas Wilmer Dewing, 1897)",
+          "details": {
+            "paragraphs": [
+              "Ihr Text wird im Lektorat als ein Gesamtwerk behandelt, das bis in alle Einzelheiten stimmig sein soll. Auf Wunsch bereinige ich über die Begutachtung hinaus einzelne Sätze, ganze Passagen oder den gesamten Text. Oder ich schreibe die Vorlage um, kürze oder verlängere Abschnitte sinngemäss und liefere Ihnen einen Text, der auch komplexe Botschaften einfach transportiert."
+            ]
+          }
         },
         {
-          "title": "Rewriting",
-          "body": "Mein Rewriting geht in der Bearbeitung Ihrer deutschen und französischen Texte und Übersetzungen einen Schritt weiter. Im Vergleich zum Lektorat studiere ich den Inhalt von Grund auf und strukturiere seine Aspekte nach Bedarf neu. Danach schreibe ich die Vorlage um, kürze oder verlängere Abschnitte sinngemäss und liefere Ihnen einen Text, der auch komplexe Botschaften einfach transportiert. Das Aufbereiten von internationalen Texten für den Schweizer Markt mit seinen Eigenheiten gehört ebenfalls hierher."
-        },
-        {
-          "title": "Postediting",
-          "body": "Mein Postediting reagiert auf einen bequemen, aber tückischen Trend: auf die automatisch erstellten Übersetzungen aus dem Deutschen ins Französische und umgekehrt. Obwohl sogenannte Übersetzungsmaschinen zusehends leistungsfähiger werden, sind die Texte oft voller Ungereimtheiten, gerade in den sprachlichen Feinheiten. Im «kleinen» Postediting mache ich Ihre maschinellen Übersetzungen verständlich sowie orthografisch und grammatikalisch fehlerfrei, im «grossen» Postediting überarbeite ich sie auch stilistisch."
+          "title": "Abschlussarbeiten",
+          "body": "Mein Lektorat verleiht Ihrer Bachelor- oder Masterarbeit den letzten sprachlichen und formalen Schliff.",
+          "imageAlt": "Drei Männer in einer Bibliothek lesen gemeinsam eine Zeitung (Illustration)",
+          "details": {
+            "paragraphs": [
+              "Ich überprüfe Ihre Abschlussarbeit hinsichtlich Rechtschreibung, Grammatik, Interpunktion und Syntax, achte auf einen einheitlichen Schreibstil und eine klare und verständliche Ausdrucksweise. Dabei optimiere ich bei Bedarf auch Satzbau und Formulierungen, ohne Ihren persönlichen Schreibstil zu verändern. Zusätzlich kontrolliere ich die Einheitlichkeit der Schreibweisen und korrigiere auf Wunsch Layout und Formatierung."
+            ]
+          }
         }
-      ]
+      ],
+      "headline": "Damit Ihre Botschaft von A bis Z korrekt ist.",
+      "audience": "Ein Angebot für Unternehmen, Verlage, Werbeagenturen, Textbüros, Studierende und andere Auftraggeber."
     },
     "rates": {
       "title": "Tarife",
-      "intro": "Meine Tarife hängen von der Art meiner Leistung ab. Immer garantiere ich jedoch für höchste Qualität und besten Service, ob ich für Unternehmen, Verlage, Werbeagenturen, Textbüros oder andere Auftraggeber arbeite.",
+      "intro": "Meine Tarife hängen von der Art meiner Leistung ab. Immer garantiere ich jedoch für höchste Qualität und besten Service, ob ich für Unternehmen, Verlage, Studierende oder andere Auftraggeber arbeite.",
       "rows": [
         {
           "label": "Korrektorat/Lektorat",
           "value": "CHF 110.–/Std."
         },
         {
-          "label": "Rewriting/Textbereinigung",
-          "value": "CHF 130.–/Std."
+          "label": "Sondertarif für NGO",
+          "value": "CHF 100.–/Std."
         },
         {
-          "label": "Postediting",
-          "value": "CHF 130.–/Std."
-        },
-        {
-          "label": "Mindesttarif Kleinaufträge",
-          "value": "CHF 55.–"
+          "label": "Sondertarif für Studierende",
+          "value": "CHF 80.–/Std."
         }
       ],
       "note": "Für umfangreiche Aufträge unterbreite ich die Tarife gerne auf Anfrage."
-    },
-    "terms": {
-      "title": "AGB",
-      "items": [
-        "Ohne anderslautende Vereinbarung richtet sich der Preis für die erbrachte Dienstleistung nach den zum Auftragszeitpunkt auf www.bilingue.ch publizierten Konditionen.",
-        "Die Rechnungsstellung erfolgt im Anschluss an die Lieferung in der Regel mit einer per Post versandten Faktur. Sie ist ohne Abzüge innerhalb von 30 Tagen zur Zahlung fällig.",
-        "Wird der Auftrag durch den Auftraggeber storniert, ist die bereits geleistete Arbeit zu bezahlen.",
-        "Ohne anderslautende Vereinbarung kann der Auftragnehmer zur Erfüllung des Auftrags die Hilfe Dritter in Anspruch nehmen.",
-        "Die vom Auftraggeber übermittelten Daten und Informationen werden vertraulich behandelt. Der Auftragnehmer verpflichtet mitwirkende Dritte ebenfalls zur Geheimhaltung.",
-        "Die Bearbeitung der Texte erfolgt mit grösster Sorgfalt. Sollte der Auftraggeber dennoch Mängel feststellen, teilt er diese dem Auftragnehmer schriftlich mit. Beanstandungen werden bis 14 Tage nach Rechnungsstellung entgegengenommen, danach gilt die Leistung als akzeptiert.",
-        "Für Fehler wird bei nachweislichem Vorsatz oder grober Fahrlässigkeit Realersatz bis zur Höhe des entgegengenommenen Auftrags geleistet. Weitere Forderungen sind ausgeschlossen. Beanstandungen an Teilen oder Teillieferungen berechtigen nicht zur Beanstandung der gesamten Lieferung.",
-        "Vereinbarte Termine werden eingehalten. Der Auftragnehmer haftet aber nicht für Verzögerungen infolge von höherer Gewalt.",
-        "Der Auftragnehmer übernimmt keine Haftung für geschäftliche oder juristische Folgen der Verwendung seiner Bearbeitungen.",
-        "Die Übermittlung von Texten und Daten zwischen Auftraggeber und Auftragnehmer erfolgt auf Gefahr des Auftraggebers.",
-        "Mit der Auftragserteilung bestätigt der Auftraggeber, dass er die vorliegenden Allgemeinen Geschäftsbedingungen zur Kenntnis genommen und akzeptiert hat."
-      ]
     }
   },
   "portrait": {
-    "title": "Porträt",
+    "title": "Über mich",
     "imageAlt": "Porträt von Danielle Lerch Süess",
     "paragraphs": [
-      "Ich bin seit 2002 freiberufliche Sprachen- und Textspezialistin, gebe Deutsch- und Französischunterricht für Anfänger und Fortgeschrittene und lektoriere Bachelor- und Masterarbeiten. Als Lektorin arbeite ich ausserdem an deutschen und französischen Texten für Unternehmen, Verlage und Werbeagenturen.",
-      "Aufgewachsen bin ich als Tochter einer deutschsprachigen Mutter und eines französischsprachigen Vaters in Biel. Nach dem Handelsdiplom folgten nach der Ausbildung am SAWI das eidgenössische Diplom als Kommunikationsleiterin und später das eidgenössische Diplom als Korrektorin in den Muttersprachen Deutsch und Französisch. Ich habe während über fünfzehn Jahren angehende Korrektoren ausgebildet, war Expertin der eidgenössischen Korrektorenprüfung und Mitglied der eidgenössischen Prüfungskommission. Daneben habe ich meinen Sohn bis zum Maturadiplom in Deutsch und Französisch unterrichtet."
+      "Ich bin zweisprachig zwischen Biel und Lausanne aufgewachsen, Mutter eines Sohnes und seit 2002 freiberufliche Sprachen- und Textspezialistin, gebe Deutsch- und Französischunterricht für Anfänger:innen und Fortgeschrittene und lektoriere Bachelor- und Masterarbeiten. Als Lektorin arbeite ich ausserdem für viele namhafte Unternehmen, Verlage und Werbeagenturen in der Deutsch- und Westschweiz.",
+      "Ich habe eine Grundausbildung in Werbung (SAWI), bilde angehende Korrektor:innen in Grammatik aus und bin Expertin der eidgenössischen Korrektorenprüfung. In meiner Freizeit lese ich neben nationalen und internationalen Pressepublikationen vor allem Gegenwartsliteratur. Ausserdem habe ich das Certificate of Proficiency in English und spreche fliessend Spanisch."
     ],
     "role": "Sprachen- und Textspezialistin"
   },
   "contact": {
     "title": "Kontakt",
-    "body": "Ich freue mich über dein Interesse an meinen Leistungen. Und du freust dich möglicherweise darüber, künftig eine einzige Ansprechpartnerin für zwei Sprachen zu haben.",
+    "body": "Ich freue mich über Ihr Interesse an meinen Leistungen.",
     "imageAlt": "Seelandschaft mit Bergen (Gemälde)",
     "labels": {
       "address": "Adresse",
@@ -215,8 +288,8 @@
     }
   },
   "cta": {
-    "contactDanielle": "Danielle kontaktieren",
-    "requestLessons": "Unterricht anfragen",
+    "contactDanielle": "Mich kontaktieren",
+    "requestLessons": "Unterricht buchen",
     "requestEditing": "Lektorat anfragen"
   },
   "footer": {
@@ -259,6 +332,199 @@
       "email": "Bitte gib deine E-Mail-Adresse ein.",
       "service": "Bitte wähle ein Anliegen.",
       "message": "Bitte schreibe eine Nachricht."
+    }
+  },
+  "terms": {
+    "short": "AGB",
+    "title": "Allgemeine Geschäftsbedingungen (AGB)",
+    "courses": {
+      "title": "Sprachcoaching",
+      "sections": [
+        {
+          "title": "1. Geltungsbereich und Angebot",
+          "paragraphs": [
+            "Diese AGB gelten für sämtliche Dienstleistungen im Bereich Privatunterricht, Nachhilfe, Sprachunterricht und Konversationskurse.",
+            "Das Angebot richtet sich an Erwachsene sowie an Schüler:innen verschiedener Schulstufen. Die AGB gelten sowohl für den Präsenz- als auch für den Onlineunterricht."
+          ]
+        },
+        {
+          "title": "2. Anmeldung und Vertragsabschluss",
+          "paragraphs": [
+            "Mit der Anmeldung zum Unterricht erklären sich die Kund:innen mit diesen Geschäftsbedingungen einverstanden.",
+            "Die Anmeldung erfolgt mündlich, telefonisch, per E-Mail oder über das Kontaktformular.",
+            "Bei minderjährigen Schüler:innen erfolgt die Anmeldung durch die Erziehungsberechtigten. Diese sind für die Einhaltung der vertraglichen Verpflichtungen und die Bezahlung des Unterrichts verantwortlich."
+          ]
+        },
+        {
+          "title": "3. Unterrichtsform und Unterrichtsdauer",
+          "paragraphs": [
+            "Der Unterricht wird individuell auf das Sprachniveau, die Lernziele und die persönlichen Bedürfnisse der Teilnehmenden abgestimmt.",
+            "Eine reguläre Unterrichtslektion dauert 45 Minuten (Unterstufe), 60 Minuten (Mittel-, Ober- und Gymnasialstufe) oder 90 Minuten (Gymnasialstufe). Abweichende Unterrichtsdauern können individuell vereinbart werden.",
+            "Der Unterricht findet im Einzel- oder Gruppenunterricht statt und wird entweder persönlich oder online durchgeführt."
+          ]
+        },
+        {
+          "title": "4. Unterrichtstermine und Ferienregelung",
+          "paragraphs": [
+            "Die Unterrichtstermine werden gemeinsam vereinbart. Vereinbarte Unterrichtstermine sind verbindlich.",
+            "Während der Ferien und an Feiertagen findet der Unterricht nur nach vorgängiger Vereinbarung statt.",
+            "Ferienabwesenheiten der Lehrperson sowie geplante Unterrichtspausen werden nach Möglichkeit frühzeitig kommuniziert."
+          ]
+        },
+        {
+          "title": "5. Preise und Zahlungsbedingungen",
+          "paragraphs": [
+            "Ohne anderslautende Vereinbarung richtet sich der Preis für die erbrachte Dienstleistung nach den zum Auftragszeitpunkt auf www.bilingue.ch publizierten Konditionen.",
+            "Die Abrechnung erfolgt monatlich in der Regel mit einer per E-Mail versandten Rechnung. Sie ist ohne Abzüge innerhalb von 30 Tagen zur Zahlung fällig.",
+            "Bei ausstehenden Zahlungen behalte ich mir vor, den Unterricht bis zum Ausgleich der offenen Beträge zu unterbrechen."
+          ]
+        },
+        {
+          "title": "6. Absagen und Verschiebungen durch die Kund:innen",
+          "paragraphs": [
+            "Eine Absage oder Verschiebung muss mindestens 24 Stunden vor dem vereinbarten Unterrichtsbeginn mitgeteilt werden.",
+            "Bei einer kurzfristigeren Absage oder bei Nichterscheinen wird die vereinbarte Lektion grundsätzlich vollständig verrechnet.",
+            "Bei rechtzeitiger Absage wird nach Möglichkeit ein Ersatztermin vereinbart. Ein Anspruch auf einen Ersatztermin besteht jedoch nicht.",
+            "In begründeten Ausnahmefällen, insbesondere bei Krankheit oder unvorhersehbaren Ereignissen, kann nach individueller Absprache eine kulante Lösung gefunden werden."
+          ]
+        },
+        {
+          "title": "7. Unterrichtsausfall und Verschiebungen durch die Lehrperson",
+          "paragraphs": [
+            "Sollte eine Lektion aus Gründen, die bei der Lehrperson liegen, nicht stattfinden können, wird nach Möglichkeit ein Ersatztermin angeboten.",
+            "Ist eine Verschiebung nicht möglich, wird die ausgefallene Lektion nicht verrechnet. Bereits bezahlte Beträge werden entsprechend gutgeschrieben oder zurückerstattet."
+          ]
+        },
+        {
+          "title": "8. Onlineunterricht und technische Voraussetzungen",
+          "paragraphs": [
+            "Beim Onlineunterricht sind die Teilnehmenden dafür verantwortlich, über eine stabile Internetverbindung sowie die erforderlichen technischen Voraussetzungen zu verfügen.",
+            "Sollte der Onlineunterricht aufgrund technischer Probleme aufseiten der Lehrperson nicht möglich sein, wird ein Ersatztermin vereinbart."
+          ]
+        },
+        {
+          "title": "9. Vertraulichkeit und Datenschutz",
+          "paragraphs": [
+            "Persönliche Angaben und Informationen der Kund:innen werden vertraulich behandelt und ausschliesslich im Rahmen der Unterrichtstätigkeit sowie der damit verbundenen administrativen Aufgaben verwendet.",
+            "Bild- und Tonaufnahmen des Unterrichts sowie deren Veröffentlichung oder Weitergabe sind ohne vorgängige Zustimmung aller betroffenen Personen nicht gestattet."
+          ]
+        },
+        {
+          "title": "10. Kündigung und Beendigung des Unterrichtsverhältnisses",
+          "paragraphs": [
+            "Das Unterrichtsverhältnis kann von beiden Seiten grundsätzlich jederzeit beendet werden. Das gesetzliche Kündigungsrecht gemäss Art. 404 OR bleibt vorbehalten.",
+            "Bereits erbrachte Unterrichtsleistungen sowie allfällige Ansprüche aufgrund einer Kündigung zur Unzeit bleiben vorbehalten."
+          ]
+        },
+        {
+          "title": "11. Unterrichtsqualität und Lernerfolg",
+          "paragraphs": [
+            "Der Unterricht wird sorgfältig vorbereitet und nach bestem Wissen und Gewissen durchgeführt.",
+            "Ein bestimmter Lernerfolg, eine bestimmte Note oder das Bestehen einer Prüfung kann jedoch nicht garantiert werden. Der Lernerfolg hängt auch von der individuellen Mitarbeit, der Vorbereitung und den persönlichen Voraussetzungen der Lernenden ab."
+          ]
+        },
+        {
+          "title": "12. Anwendbares Recht und Schlussbestimmungen",
+          "paragraphs": [
+            "Es gilt ausschliesslich schweizerisches Recht. Für Streitigkeiten gelten die gesetzlichen Gerichtsstände. Zwingende gesetzliche Gerichtsstände bleiben vorbehalten.",
+            "Sollten einzelne Bestimmungen dieser AGB unwirksam sein oder werden, bleiben die übrigen Bestimmungen davon unberührt.",
+            "Es gilt die zum Zeitpunkt der Anmeldung gültige Fassung dieser AGB."
+          ]
+        }
+      ]
+    },
+    "editing": {
+      "title": "Lektorat",
+      "sections": [
+        {
+          "title": "1. Geltungsbereich",
+          "paragraphs": [
+            "Diese AGB gelten für sämtliche Dienstleistungen des Auftragnehmers im Bereich Korrektorat, Lektorat und sprachliche Textbearbeitung. Sie gelten sowohl gegenüber Unternehmen und Institutionen als auch gegenüber Privatpersonen, insbesondere Studierenden und Autor:innen.",
+            "Abweichende individuelle Vereinbarungen zwischen Auftraggeber und Auftragnehmer gehen diesen AGB vor. Zwingende gesetzliche Bestimmungen bleiben vorbehalten."
+          ]
+        },
+        {
+          "title": "2. Mitwirkungspflichten des Auftraggebers",
+          "paragraphs": [
+            "Der Auftraggeber stellt dem Auftragnehmer sämtliche für die Ausführung des Auftrags erforderlichen Unterlagen und Informationen vollständig und rechtzeitig zur Verfügung. Er ist für die Rechtmässigkeit, Vollständigkeit und inhaltliche Richtigkeit der übermittelten Texte und Informationen verantwortlich.",
+            "Verzögerungen oder Mehraufwand aufgrund unvollständiger, fehlerhafter oder verspätet übermittelter Unterlagen können zu einer Anpassung der vereinbarten Termine und des Honorars führen."
+          ]
+        },
+        {
+          "title": "3. Preise und Zahlungsbedingungen",
+          "paragraphs": [
+            "Ohne anderslautende Vereinbarung richtet sich der Preis für die erbrachte Dienstleistung nach den zum Auftragszeitpunkt auf www.bilingue.ch publizierten Konditionen.",
+            "Die Abrechnung erfolgt im Anschluss an die Lieferung in der Regel mit einer per E-Mail versandten Rechnung. Sie ist ohne Abzüge innerhalb von 30 Tagen zur Zahlung fällig."
+          ]
+        },
+        {
+          "title": "4. Stornierung und Auftragsabbruch",
+          "paragraphs": [
+            "Bei einer Stornierung oder einem Abbruch des Auftrags durch den Auftraggeber sind die bis zum Zeitpunkt der Stornierung erbrachten Leistungen zu vergüten."
+          ]
+        },
+        {
+          "title": "5. Ausführung des Auftrags und Beizug Dritter",
+          "paragraphs": [
+            "Ohne anderslautende Vereinbarung kann der Auftragnehmer zur Erfüllung des Auftrags die Hilfe Dritter in Anspruch nehmen."
+          ]
+        },
+        {
+          "title": "6. Vertraulichkeit und Datenschutz",
+          "paragraphs": [
+            "Die vom Auftraggeber übermittelten Daten und Informationen werden vertraulich behandelt. Der Auftragnehmer verpflichtet mitwirkende Dritte ebenfalls zur Geheimhaltung.",
+            "Der Auftragnehmer kann zur Unterstützung seiner Arbeit digitale Hilfsmittel und KI-gestützte Werkzeuge einsetzen. Eine Übermittlung von Kundentexten an externe Dienste erfolgt nur unter Beachtung der anwendbaren datenschutzrechtlichen Bestimmungen und der vereinbarten Vertraulichkeit. Besondere Anforderungen des Auftraggebers an die Verwendung solcher Werkzeuge sind vor Auftragsbeginn mitzuteilen und ausdrücklich zu vereinbaren.",
+            "Der Auftragnehmer bewahrt übermittelte Unterlagen und bearbeitete Dokumente nur so lange auf, wie dies für die Abwicklung des Auftrags erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Anschliessend werden die Daten gelöscht, sofern keine andere Vereinbarung oder gesetzliche Verpflichtung entgegensteht."
+          ]
+        },
+        {
+          "title": "7. Urheberrechte",
+          "paragraphs": [
+            "Die Urheberrechte an den vom Auftraggeber zur Bearbeitung übermittelten Texten verbleiben beim Auftraggeber beziehungsweise bei den jeweiligen Rechteinhabern."
+          ]
+        },
+        {
+          "title": "8. Sorgfalt und Beanstandungen",
+          "paragraphs": [
+            "Die Bearbeitung der Texte erfolgt mit grösster Sorgfalt. Sollte der Auftraggeber dennoch Mängel feststellen, teilt er diese dem Auftragnehmer schriftlich mit.",
+            "Beanstandungen werden bis 14 Tage nach Rechnungsstellung entgegengenommen, danach gilt die Leistung als akzeptiert.",
+            "Beanstandungen an Teilen oder Teillieferungen berechtigen nicht zur Beanstandung der gesamten Lieferung."
+          ]
+        },
+        {
+          "title": "9. Haftung",
+          "paragraphs": [
+            "Für Fehler wird bei nachweislichem Vorsatz oder grober Fahrlässigkeit Realersatz bis zur Höhe des entgegengenommenen Auftrags geleistet. Weitere Forderungen sind ausgeschlossen.",
+            "Der Auftragnehmer übernimmt keine Haftung für geschäftliche oder juristische Folgen der Verwendung seiner Bearbeitungen."
+          ]
+        },
+        {
+          "title": "10. Termine und höhere Gewalt",
+          "paragraphs": [
+            "Vereinbarte Termine werden eingehalten. Der Auftragnehmer haftet aber nicht für Verzögerungen infolge von höherer Gewalt."
+          ]
+        },
+        {
+          "title": "11. Übermittlung von Texten und Daten",
+          "paragraphs": [
+            "Die Übermittlung von Texten und Daten zwischen Auftraggeber und Auftragnehmer erfolgt auf Gefahr des Auftraggebers."
+          ]
+        },
+        {
+          "title": "12. Anerkennung der AGB",
+          "paragraphs": [
+            "Mit der Auftragserteilung bestätigt der Auftraggeber, dass er die vorliegenden AGB zur Kenntnis genommen und akzeptiert hat."
+          ]
+        },
+        {
+          "title": "13. Anwendbares Recht und Schlussbestimmungen",
+          "paragraphs": [
+            "Es gilt ausschliesslich schweizerisches Recht. Für Streitigkeiten gelten die gesetzlichen Gerichtsstände. Zwingende gesetzliche Gerichtsstände bleiben vorbehalten.",
+            "Sollten einzelne Bestimmungen dieser AGB unwirksam sein oder werden, bleiben die übrigen Bestimmungen davon unberührt.",
+            "Es gilt die zum Zeitpunkt der Auftragserteilung gültige Fassung dieser AGB."
+          ]
+        }
+      ]
     }
   }
 }

@@ -12,13 +12,16 @@ export const siteUrl = (
 // Local builds and preview deployments stay noindex and disallowed in robots.txt.
 export const isIndexable = process.env.SITE_INDEXING === "true";
 
+// Locales search engines may index. Add "fr" / "en" here once translated.
+export const indexableLocales: readonly string[] = ["de"];
+
 // Every page exists under the same path in each locale ("" = home).
 export const pagePaths = ["", "/courses", "/editing", "/terms"] as const;
 export type PagePath = (typeof pagePaths)[number];
 
 // Reciprocal hreflang set (+ x-default → German) for one page.
 export const languageAlternates = (path: PagePath) => ({
-  ...Object.fromEntries(locales.map((l) => [l, `${siteUrl}/${l}${path}`])),
+  ...Object.fromEntries(locales.filter((l) => indexableLocales.includes(l)).map((l) => [l, `${siteUrl}/${l}${path}`])),
   "x-default": `${siteUrl}/${defaultLocale}${path}`,
 });
 

@@ -34,7 +34,7 @@ export default async function Footer() {
       <div className="border-t border-foreground/10 footer__bottom">
         <div className="page-x flex flex-wrap items-center justify-between gap-x-10 gap-y-2 py-4 pr-20 text-xs text-secondary footer__bottom-inner">
           <p className="footer__copyright">
-            © {brand.name} · {brand.descriptor}
+            © {brand.name}. {brand.tagline}
           </p>
           <Link href={`/${lang}/terms`} className={`${link} footer__terms-link`}>
             {common.termsSubtitle}

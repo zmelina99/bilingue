@@ -34,7 +34,7 @@
     "meta": {
       "description": "Cours particuliers et soutien scolaire en allemand et en français : cours individuels, à deux, en petits groupes et de conversation."
     },
-    "imageAlt": "Une jeune personne lit un livre à la lueur d'une lampe, accoudée à une table (gravure)",
+    "imageAlt": "Deux femmes à une table, l'une lit un livre (peinture)",
     "offer": {
       "title": "Mon offre",
       "modal": {
@@ -114,23 +114,21 @@
         }
       ],
       "note": "Pour une évaluation du niveau, je soumets volontiers mes tarifs sur demande."
-    },
-    "terms": {
-      "title": "CGV",
-      "pending": "Conditions générales à venir."
     }
   },
   "editing": {
     "meta": {
       "description": "Correction, révision, réécriture et post-édition de textes, traductions et travaux de fin d'études en allemand et en français."
     },
-    "imageAlt": "Deux femmes à une table, l'une lit un livre (peinture)",
+    "imageAlt": "Une jeune personne lit un livre à la lueur d'une lampe, accoudée à une table (gravure)",
     "clients": {
       "title": "Ils nous font confiance",
       "subtitle": "De B à W",
       "external": "s’ouvre dans un nouvel onglet",
       "showAll": "Afficher tous les clients",
-      "showLess": "Afficher moins"
+      "showLess": "Afficher moins",
+      "previous": "Précédent",
+      "next": "Suivant"
     },
     "services": {
       "title": "Prestations",
@@ -176,22 +174,6 @@
         }
       ],
       "note": "Pour les mandats volumineux, je soumets volontiers mes tarifs sur demande."
-    },
-    "terms": {
-      "title": "CGV",
-      "items": [
-        "Sauf convention contraire, le prix de la prestation fournie est fixé selon les conditions publiées sur www.bilingue.ch au moment du mandat.",
-        "La facturation intervient en règle générale après la livraison, sous la forme d'une facture envoyée par la poste. Elle est payable sans déduction dans un délai de 30 jours.",
-        "Si le mandant annule le mandat, le travail déjà effectué doit être payé.",
-        "Sauf convention contraire, le mandataire peut faire appel à des tiers pour l'exécution du mandat.",
-        "Les données et informations transmises par le mandant sont traitées de manière confidentielle. Le mandataire engage également les tiers participants à la confidentialité.",
-        "Les textes sont traités avec le plus grand soin. Si le mandant constate malgré tout des défauts, il en informe le mandataire par écrit. Les réclamations sont acceptées jusqu'à 14 jours après la facturation ; passé ce délai, la prestation est réputée acceptée.",
-        "En cas d'erreur résultant d'une intention avérée ou d'une négligence grave, une réparation en nature est fournie jusqu'à concurrence du montant du mandat reçu. Toute autre prétention est exclue. Les réclamations portant sur des parties ou des livraisons partielles ne donnent pas droit à contester l'ensemble de la livraison.",
-        "Les délais convenus sont respectés. Le mandataire n'est toutefois pas responsable des retards dus à un cas de force majeure.",
-        "Le mandataire n'assume aucune responsabilité quant aux conséquences commerciales ou juridiques de l'utilisation de ses travaux.",
-        "La transmission de textes et de données entre le mandant et le mandataire s'effectue aux risques du mandant.",
-        "En passant commande, le mandant confirme avoir pris connaissance des présentes conditions générales et les avoir acceptées."
-      ]
     }
   },
   "portrait": {
@@ -260,5 +242,8 @@
       "service": "Veuillez choisir votre demande.",
       "message": "Veuillez écrire un message."
     }
+  },
+  "terms": {
+    "short": "CGV"
   }
 }

@@ -55,7 +55,7 @@ export default function Section({
           <summary className="flex min-h-20 cursor-pointer list-none items-center justify-between gap-6 py-6 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-foreground md:py-8 [&::-webkit-details-marker]:hidden section__summary">
             <p
               id={`${id}-title`}
-              className={`font-title text-2xl leading-tight font-semibold tracking-tight md:text-3xl section__title ${headingAlignment}`}
+              className={`heading-3 section__title ${headingAlignment}`}
             >
               {title}
             </p>
@@ -122,16 +122,10 @@ export default function Section({
           </div>
         ) : (
           <>
-            <div className="grid-page items-end section__header">
-              <div
-                className={`section__heading-wrap ${
-                  isCentered && !intro ? "col-span-12" : "md:col-span-7"
-                }`}
-              >
-                {heading}
-              </div>
+            <div className="section__header">
+              <div className="section__heading-wrap">{heading}</div>
               {intro && (
-                <p className="body-text md:col-span-4 md:col-start-9 section__intro">
+                <p className="body-text mt-4 w-full max-w-none md:mt-5 section__intro">
                   {intro}
                 </p>
               )}
