@@ -8,7 +8,7 @@ const link =
 
 export default async function Footer() {
   const lang = await getLocale();
-  const { header, common, footer } = await getDictionary();
+  const { header, footer, terms } = await getDictionary();
 
   const links = [
     { href: `/${lang}/courses`, label: header.nav.courses },
@@ -36,9 +36,15 @@ export default async function Footer() {
           <p className="footer__copyright">
             © {brand.name}. {brand.tagline}
           </p>
-          <Link href={`/${lang}/terms`} className={`${link} footer__terms-link`}>
-            {common.termsSubtitle}
-          </Link>
+          <ul className="flex gap-x-5 footer__terms-list">
+            {(["courses", "editing"] as const).map((k) => (
+              <li key={k} className="footer__terms-item">
+                <Link href={`/${lang}/${k}#agb`} className={`${link} footer__terms-link`}>
+                  {terms.short} {terms[k].title}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </footer>

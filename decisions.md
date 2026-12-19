@@ -5,7 +5,7 @@ Design, content and technical decisions for the Bilingue website, as made so far
 ## Content
 
 - **Source of truth:** the German manuscripts (`Manus_Website.docx`, then `Manus_Website (1).docx`). All text is used word for word.
-- **Quirks kept as in the manuscript:** "Gymnasialstufe" appears twice in the Einzelunterricht rates; "richten sich alle, die" in Konversationskurse. Still to confirm with the client.
+- **Quirk kept as in the manuscript:** "richten sich alle, die" in Konversationskurse. Still to confirm with the client.
 - **Languages:** only German is live. French and English fall back to German text. They are `noindex` and left out of the sitemap and hreflang. The language switcher is hidden (`SHOW_LANGUAGE_SWITCHER = false` in `Header.tsx`). Re-enable once translations exist.
 - **Terms (AGB):** one page with two sections (Sprachcoaching, Lektorat). `((???))` markers from the manuscript are omitted.
 - **Landing page:** no owner name in the hero. Headline is "Coaching in Deutsch und Französisch, Lektorat von Abschlussarbeiten."
@@ -52,8 +52,12 @@ Design, content and technical decisions for the Bilingue website, as made so far
 - All enabled buttons show a pointer cursor (global rule in `globals.css`). A disabled submit button keeps its wait cursor.
 - Checks run after changes: `npx tsc --noEmit`. A full `npm run build` was last run after the first large batch of changes.
 
+## Resolved
+
+- Gymnasialstufe appeared twice in the Einzelunterricht rates. The 90-minute option (CHF 120.–/90 Min.) was removed from the rates; the 60-minute row (CHF 90.–/60 Min.) stays. The AGB text still mentions 90 minutes for Gymnasialstufe; not changed.
+
 ## Open questions
 
-- Gymnasialstufe duplicate row and the "richten sich alle" wording.
+- The "richten sich alle" wording in Konversationskurse.
 - Whether to translate French and English, and when.
 - Whether the manuscript's phone layout (both numbers on one line) should be mirrored.

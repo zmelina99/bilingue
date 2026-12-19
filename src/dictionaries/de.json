@@ -119,7 +119,7 @@
           }
         }
       ],
-      "headline": "Deutsch- und Französischunterricht im Aeugstertal.",
+      "headline": "Sprachunterricht im Aeugstertal.",
       "audience": "Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats."
     },
     "rates": {
@@ -141,10 +141,6 @@
         {
           "label": "Gymnasialstufe",
           "value": "CHF 90.–/60 Min."
-        },
-        {
-          "label": "Gymnasialstufe",
-          "value": "CHF 120.–/90 Min."
         },
         {
           "label": "Erwachsene/Konversation",
@@ -290,7 +286,7 @@
   "cta": {
     "contactDanielle": "Mich kontaktieren",
     "requestLessons": "Unterricht buchen",
-    "requestEditing": "Lektorat anfragen"
+    "requestEditing": "Offerte anfragen"
   },
   "footer": {
     "navLabel": "Fusszeile"

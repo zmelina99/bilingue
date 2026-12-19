@@ -50,7 +50,7 @@ export default function Hero({
           <p className="eyebrow text-primary-800 hero__eyebrow">{eyebrow}</p>
 
           <h1
-            className="mt-3 heading-hero text-balance break-words [hyphens:auto] hero__title"
+            className="mt-3 heading-hero md:text-[clamp(2.5rem,5.4vw,5.25rem)]! lg:text-[clamp(2.5rem,4.2vw,5.25rem)]! text-balance [hyphens:none] hero__title"
           >
             {title}
           </h1>

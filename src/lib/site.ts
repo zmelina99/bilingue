@@ -16,7 +16,7 @@ export const isIndexable = process.env.SITE_INDEXING === "true";
 export const indexableLocales: readonly string[] = ["de"];
 
 // Every page exists under the same path in each locale ("" = home).
-export const pagePaths = ["", "/courses", "/editing", "/terms"] as const;
+export const pagePaths = ["", "/courses", "/editing"] as const;
 export type PagePath = (typeof pagePaths)[number];
 
 // Reciprocal hreflang set (+ x-default → German) for one page.

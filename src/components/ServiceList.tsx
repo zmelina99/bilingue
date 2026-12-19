@@ -56,7 +56,7 @@ export default function ServiceList({
                 />
               </div>
             </Reveal>
-            <h3 className="mt-5 heading-4 service-list__title">
+            <h3 className="mt-5 heading-4 text-[28px]! service-list__title">
               {item.title}
             </h3>
             <p className="mt-3 flex-1 leading-relaxed text-foreground/70 service-list__body">
