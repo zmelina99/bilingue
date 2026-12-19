@@ -20,7 +20,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: header.nav.courses,
     description: courses.meta.description,
-    keywords: courses.meta.keywords,
     alternates: alternatesFor(lang, "/sprachcoaching"),
     openGraph: {
       title: header.nav.courses,

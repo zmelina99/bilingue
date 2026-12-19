@@ -21,7 +21,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: header.nav.editing,
     description: editing.meta.description,
-    keywords: editing.meta.keywords,
     alternates: alternatesFor(lang, "/lektorat"),
     openGraph: {
       title: header.nav.editing,
