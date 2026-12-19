@@ -53,7 +53,7 @@ export default async function ServicePage({
 }) {
   const lang = await getLocale();
   const { dictionary, item, meta } = await load(section, slug);
-  const { header, cta, common } = dictionary;
+  const { header, cta } = dictionary;
   const sectionName = header.nav[section];
   const isCourses = section === "courses";
   const path = servicePath(section, slug);
@@ -111,7 +111,7 @@ export default async function ServicePage({
               size="md"
               arrow
             >
-              {common.otherOptions}
+              {sectionName}
             </ButtonLink>
           </div>
         </div>

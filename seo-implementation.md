@@ -8,7 +8,7 @@ No page wording was changed. Everything below is structure, metadata and markup.
 3. **Per-page metadata.** Title, description and canonical URL for every service page (title = service name + section, description = the card's existing text). Added to the existing hreflang setup.
 4. **Sitemap.** The six service URLs were added (German only; fr/en stay `noindex`).
 5. **Structured data (JSON-LD).** `ProfessionalService` on every page (name, address, phone, e-mail, owner, languages, area served: Aeugstertal and Affoltern am Albis). `Service` and `BreadcrumbList` on each service page. Facts from the manuscript only: no prices, reviews or opening hours.
-6. **Landing-page feel.** Each service page has: the text, two buttons (request, and "Weitere Angebote" back to the section overview), "Tarife" and the contact form. No "Über mich", clients or sibling links: those stay on the section pages.
+6. **Landing-page feel.** Each service page has: the text, two buttons (request, and the section name, "Sprachcoaching" or "Lektorat", back to the section overview), "Tarife" and the contact form. No "Über mich", clients or sibling links: those stay on the section pages.
 7. **More text per service.** Add paragraphs to `details.paragraphs` in `src/dictionaries/de.json` (courses.offer.items / editing.services.items). They show on the page and in the dialog.
 
 ## Where
@@ -29,15 +29,13 @@ No page wording was changed. Everything below is structure, metadata and markup.
 - Create a Google Business Profile; connect Google Search Console and submit `/sitemap.xml`.
 - Test the structured data in Google's Rich Results Test.
 
-## Questions for the client
-1. **Local terms:** "Affoltern am Albis" and "Aeugst am Albis" appear nowhere in the visible text, only "Aeugstertal". May we add one sentence naming where she teaches (and online)? Is Aeugst am Albis part of the area?
-2. **Missing keywords:** Nachhilfe, Privatunterricht, Wortschatz and Diplomarbeit are not in the visible text. Does she want them in the service texts? Proposed wording to be approved by her.
-3. **Longer texts:** each service has one short paragraph (about 60–100 words). Each now has its own page; ~150–300 words per service would help it rank. Can she write more (for example, typical questions, who it suits, how a first lesson works)?
-4. **Page titles:** proposals, for approval: "Sprachcoaching – Deutsch- und Französischunterricht im Aeugstertal" and "Lektorat – Korrektorat und Lektorat von Abschlussarbeiten".
+## Open points for the client
+1. **Extra text per service** (200-500 words, unique per page): she adds paragraphs after the existing ones, in `details.paragraphs` in `de.json`. Optional short subheadings.
+2. **Approve wording:** the page titles (tab/Google text).
+3. **Local terms, in visible text:** one sentence on each Sprachcoaching service page (Aeugstertal, Affoltern am Albis, online); next to "Sprachunterricht im Aeugstertal." on the section page; one short line in the contact section or footer. Confirm whether Aeugst am Albis is part of her area.
+4. **Missing keywords:** Nachhilfe, Privatunterricht, Wortschatz, Diplomarbeit, used naturally in the matching service texts.
 5. **Typo:** "richten sich alle, die" should read "richten sich an alle, die" (Konversationskurse).
-6. **Priority language:** the home page leads with "Deutsch und Französisch". Is German the main service? The keyword list also puts Deutsch first.
-7. **Einbürgerung, Expats, ZAP, Matura** appear only inside the Deutschunterricht text. Are they important enough to get their own pages later?
-8. **Contact details:** confirm the phone and mobile numbers, the address, and whether she wants them public in search results (Google can show them).
-9. **Reviews:** does she have client or student testimonials she can use? They help local ranking.
-10. **Google Business Profile:** who creates it, and does she want her home address shown or hidden (service-area business)?
-11. **Translations:** will French and English versions come, and when? They stay hidden from Google until then.
+6. **Einbuergerung, Expats, ZAP, Matura:** only inside the Deutschunterricht text. Own pages later?
+7. **Google Business Profile:** who sets it up, and show or hide the home address (service-area business)?
+
+Out of scope for now: French and English versions.
