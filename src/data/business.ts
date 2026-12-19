@@ -110,6 +110,7 @@ export const allClients: Client[] = [
   {
     id: "ringier-romandie",
     name: "Ringier Romandie",
+    url: "https://www.ringier.ch",
     logo: { src: "/clients/ringier-romandie.svg", width: 132, height: 27 },
   },
   { id: "rivella", name: "Rivella", url: "https://www.rivella.ch" },
@@ -117,6 +118,7 @@ export const allClients: Client[] = [
   {
     id: "tamedia-publications-romandes",
     name: "Tamedia Publications romandes",
+    url: "https://www.tamedia.ch",
     logo: { src: "/clients/tamedia.svg", width: 132, height: 26 },
   },
   {

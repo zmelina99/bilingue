@@ -136,6 +136,13 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Landing page: the page canvas (also the phone browser's bottom bar and
+   overscroll area) is beige like the page, not white. */
+html:has(.home),
+html:has(.home) body {
+  background: var(--color-surface);
+}
+
 ::selection {
   background: var(--color-primary-200);
   color: var(--color-primary-950);
