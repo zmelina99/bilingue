@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ArrowLink from "@/components/ArrowLink";
 import ButtonLink from "@/components/ButtonLink";
 import ClientsSection from "@/components/ClientsSection";
 import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import JsonLd from "@/components/JsonLd";
-import PortraitSection from "@/components/PortraitSection";
-import RatesSection from "@/components/RatesSection";
 import { sectionSegment, serviceSections, servicePath, type ServiceSection } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { alternatesFor } from "@/lib/site";
@@ -26,10 +23,7 @@ async function load(section: ServiceSection, slug: string) {
   // Untranslated draft locales (fr/en) have no full text for this service yet: no page.
   if (!item?.details) notFound();
   const meta = serviceSections[section][index];
-  const siblings = serviceSections[section]
-    .map(({ slug: siblingSlug }, i) => ({ title: items[i].title, slug: siblingSlug }))
-    .filter((_, i) => i !== index);
-  return { dictionary, item, meta, siblings };
+  return { dictionary, item, meta };
 }
 
 export const serviceStaticParams = (section: ServiceSection) =>
@@ -58,7 +52,7 @@ export default async function ServicePage({
   slug: string;
 }) {
   const lang = await getLocale();
-  const { dictionary, item, meta, siblings } = await load(section, slug);
+  const { dictionary, item, meta } = await load(section, slug);
   const { header, cta, common } = dictionary;
   const sectionName = header.nav[section];
   const isCourses = section === "courses";
@@ -120,25 +114,10 @@ export default async function ServicePage({
               {common.otherOptions}
             </ButtonLink>
           </div>
-
-          <nav
-            aria-label={sectionName}
-            className="mt-8 flex flex-wrap gap-x-8 gap-y-3 service-page__links"
-          >
-            {siblings.map((s) => (
-              <ArrowLink key={s.slug} href={`/${lang}/${sectionSegment[section]}/${s.slug}`}>
-                {s.title}
-              </ArrowLink>
-            ))}
-          </nav>
         </div>
       </section>
 
-      <PortraitSection />
-
       {!isCourses && <ClientsSection />}
-
-      <RatesSection section={section} />
 
       <ContactSection
         inquiryLabel={isCourses ? cta.requestLessons : cta.requestEditing}
