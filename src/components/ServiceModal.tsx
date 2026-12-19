@@ -86,9 +86,11 @@ export default function ServiceModal({
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
-        className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-[720px] overflow-y-auto overscroll-contain rounded-lg bg-transparent p-0 text-foreground shadow-2xl shadow-ink/20 backdrop:bg-ink/40 open:motion-safe:animate-fade-up open:backdrop:motion-safe:animate-fade-in sm:max-h-[calc(100dvh-3rem)] service-modal__overlay"
+        className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-[720px] overflow-hidden rounded-lg bg-transparent p-0 text-foreground shadow-2xl shadow-ink/20 backdrop:bg-ink/40 open:motion-safe:animate-fade-up open:backdrop:motion-safe:animate-fade-in sm:max-h-[calc(100dvh-3rem)] service-modal__overlay"
       >
-        <div className="relative bg-surface p-10 md:p-12 service-modal service-modal__panel">
+        <div className="relative flex max-h-[calc(100dvh-2rem)] flex-col bg-surface sm:max-h-[calc(100dvh-3rem)] service-modal service-modal__panel">
+          {/* Fixed header: title and close button stay while the content scrolls under it. */}
+          <div className="shrink-0 px-10 pt-10 pb-5 md:px-12 md:pt-12 service-modal__fixed">
           <button
             type="button"
             onClick={close}
@@ -126,6 +128,9 @@ export default function ServiceModal({
             aria-hidden
             className="mt-5 h-0.5 w-12 bg-primary-800 service-modal__divider"
           />
+          </div>
+
+          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain border-t border-foreground/10 px-10 pb-10 md:px-12 md:pb-12 service-modal__scroll">
 
           <div className="mt-6 space-y-4 leading-relaxed text-foreground/75 service-modal__content">
             {paragraphs.map((paragraph, i) => (
@@ -162,6 +167,7 @@ export default function ServiceModal({
                 {cta}
               </ButtonLink>
             </div>
+          </div>
           </div>
         </div>
       </dialog>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import TermsLink from "@/components/TermsLink";
 import { brand } from "@/data/business";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 
@@ -8,7 +9,7 @@ const link =
 
 export default async function Footer() {
   const lang = await getLocale();
-  const { header, footer, terms } = await getDictionary();
+  const { header, common, footer, terms } = await getDictionary();
 
   const links = [
     { href: `/${lang}/courses`, label: header.nav.courses },
@@ -36,15 +37,13 @@ export default async function Footer() {
           <p className="footer__copyright">
             © {brand.name}. {brand.tagline}
           </p>
-          <ul className="flex gap-x-5 footer__terms-list">
-            {(["courses", "editing"] as const).map((k) => (
-              <li key={k} className="footer__terms-item">
-                <Link href={`/${lang}/${k}#agb`} className={`${link} footer__terms-link`}>
-                  {terms.short} {terms[k].title}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <TermsLink
+            lang={lang}
+            label={common.termsSubtitle}
+            closeLabel={common.close}
+            blocks={{ courses: terms.courses, editing: terms.editing }}
+            className={`${link} footer__terms-link`}
+          />
         </div>
       </div>
     </footer>

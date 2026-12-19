@@ -8,7 +8,6 @@ import PortraitSection from "@/components/PortraitSection";
 import RatesList from "@/components/RatesList";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
-import TermsSection from "@/components/TermsSection";
 import heroArt from "@/assets/art/SAAM-1971.170_1.jpg";
 import korrektoratArt from "@/assets/art/mucha-reading.jpg";
 import lektoratArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
@@ -133,8 +132,6 @@ export default async function EditingPage() {
           <ArrowLink href="#contact">{cta.requestEditing}</ArrowLink>
         </p>
       </Section>
-
-      <TermsSection which="editing" />
 
       <ContactSection inquiryLabel={cta.requestEditing} defaultService="editing" />
     </main>

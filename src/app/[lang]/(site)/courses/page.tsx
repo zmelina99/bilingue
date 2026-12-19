@@ -7,7 +7,6 @@ import PortraitSection from "@/components/PortraitSection";
 import RatesList from "@/components/RatesList";
 import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
-import TermsSection from "@/components/TermsSection";
 import heroArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
 import deutschArt from "@/assets/art/ancher-reading.jpg";
 import franzoesischArt from "@/assets/art/chapbook.jpg";
@@ -98,8 +97,6 @@ export default async function CoursesPage() {
           <ArrowLink href="#contact">{cta.requestLessons}</ArrowLink>
         </p>
       </Section>
-
-      <TermsSection which="courses" />
 
       <ContactSection inquiryLabel={cta.requestLessons} defaultService="coaching" />
     </main>
