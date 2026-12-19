@@ -9,7 +9,7 @@ No page wording was changed. Everything below is structure, metadata and markup.
 4. **Sitemap.** The six service URLs were added (German only; fr/en stay `noindex`).
 5. **Structured data (JSON-LD).** `ProfessionalService` on every page (name, address, phone, e-mail, owner, languages, area served: Aeugstertal and Affoltern am Albis). `Service` and `BreadcrumbList` on each service page. Facts from the manuscript only: no prices, reviews or opening hours.
 6. **Landing-page feel.** Each service page has: the text, two buttons (request, and the section name, "Sprachcoaching" or "Lektorat", back to the section overview), "Tarife" and the contact form. No "Über mich", clients or sibling links: those stay on the section pages.
-7. **More text per service.** Add paragraphs to `details.paragraphs` in `src/dictionaries/de.json` (courses.offer.items / editing.services.items). They show on the page and in the dialog.
+7. **Standalone-only text.** Each service has a `pageSections` field in `src/dictionaries/de.json` (courses.offer.items / editing.services.items): short headed sections shown only on the standalone page. `body` and `details.paragraphs` (the manuscript text, also shown in the dialog and on the section pages) are untouched. First drafts (about 150-280 new words per service, 217-379 words per page in total) use only facts from her existing texts; they need her review. More text can be added to the same field.
 
 ## Where
 - `src/data/services.ts`: slugs and artwork per service (one place to edit).
@@ -32,9 +32,9 @@ No page wording was changed. Everything below is structure, metadata and markup.
 ## Open points for the client
 1. **Extra text per service** (200-500 words, unique per page): she adds paragraphs after the existing ones, in `details.paragraphs` in `de.json`. Optional short subheadings.
 2. **Approve wording:** the page titles (tab/Google text).
-3. **Local terms, in visible text:** one sentence on each Sprachcoaching service page (Aeugstertal, Affoltern am Albis, online); next to "Sprachunterricht im Aeugstertal." on the section page; one short line in the contact section or footer. Confirm whether Aeugst am Albis is part of her area.
+3. **Local terms, in visible text:** one sentence on each Sprachcoaching service page (Aeugstertal, Affoltern am Albis, online); next to "Sprachunterricht im Aeugstertal." on the section page; one short line in the contact section or footer. Aeugst am Albis, Affoltern am Albis and Aeugstertal are named in the Sprachcoaching service texts (lessons in Aeugstertal or online).
 4. **Missing keywords:** Nachhilfe, Privatunterricht, Wortschatz, Diplomarbeit, used naturally in the matching service texts.
-5. **Typo:** "richten sich alle, die" should read "richten sich an alle, die" (Konversationskurse).
+5. **Typo:** fixed ("richten sich an alle, die", Konversationskurse).
 6. **Einbuergerung, Expats, ZAP, Matura:** only inside the Deutschunterricht text. Own pages later?
 7. **Google Business Profile:** who sets it up, and show or hide the home address (service-area business)?
 

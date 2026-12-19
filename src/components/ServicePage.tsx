@@ -97,6 +97,15 @@ export default async function ServicePage({
               {item.details.paragraphs.map((paragraph, i) => (
                 <p key={i}>{paragraph}</p>
               ))}
+              {/* Extra text that only the standalone page shows (the dialog keeps the manuscript text). */}
+              {item.pageSections?.map((section) => (
+                <div key={section.heading} className="space-y-4 pt-6 service-page__section">
+                  <h2 className="heading-3 service-page__heading">{section.heading}</h2>
+                  {section.paragraphs.map((paragraph, i) => (
+                    <p key={i}>{paragraph}</p>
+                  ))}
+                </div>
+              ))}
             </div>
           </div>
 
