@@ -1,5 +1,9 @@
 type Row = { label: string; value: string };
-type Props = { rows: Row[] };
+type Props = {
+  rows: Row[];
+  /** Draw the rule above the first row (default). */
+  topRule?: boolean;
+};
 
 // A row with an empty value is a group heading (e.g. "Einzelunterricht") for the rows after it.
 function toGroups(rows: Row[]) {
@@ -15,7 +19,7 @@ function toGroups(rows: Row[]) {
 }
 
 // Plain ruled list. The unit after "/" (per hour, per lesson) is set quieter than the price.
-export default function RatesList({ rows }: Props) {
+export default function RatesList({ rows, topRule = true }: Props) {
   return (
     <div className="space-y-8 rates-list">
       {toGroups(rows).map((group, g) => (
@@ -25,7 +29,7 @@ export default function RatesList({ rows }: Props) {
               {group.heading}
             </h3>
           )}
-          <dl className="border-t border-foreground/15 rates-list__rows">
+          <dl className={`${topRule ? "border-t" : ""} border-foreground/15 rates-list__rows`}>
             {group.rows.map((row, i) => {
               const cut = row.value.indexOf("/");
               const price = cut === -1 ? row.value : row.value.slice(0, cut);

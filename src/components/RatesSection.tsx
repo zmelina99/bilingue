@@ -7,9 +7,12 @@ import { getDictionary } from "@/lib/dictionaries";
 export default async function RatesSection({
   section,
   closeToPrevious,
+  plain,
 }: {
   section: "courses" | "editing";
   closeToPrevious?: boolean;
+  /** No rule above the first row, and the list is centred beside the text (md+). */
+  plain?: boolean;
 }) {
   const { courses, editing, cta } = await getDictionary();
   const rates = section === "courses" ? courses.rates : editing.rates;
@@ -20,8 +23,9 @@ export default async function RatesSection({
       id="rates"
       title={rates.title}
       tone="surface"
-      aside={<RatesList rows={rates.rows} />}
+      aside={<RatesList rows={rates.rows} topRule={!plain} />}
       closeToPrevious={closeToPrevious}
+      centerAside={plain}
     >
       <p className={`font-sans max-md:leading-[1.6] ${section}__rates-intro`}>{rates.intro}</p>
       <p className={`font-sans text-sm max-md:leading-[1.6] ${section}__rates-note`}>{rates.note}</p>

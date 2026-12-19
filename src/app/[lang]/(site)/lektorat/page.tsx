@@ -90,7 +90,7 @@ export default async function EditingPage() {
       {/* Trust proof follows the portrait, as in the manuscript. */}
       <ClientsSection />
 
-      <RatesSection section="editing" />
+      <RatesSection section="editing" plain />
 
       <ContactSection inquiryLabel={cta.requestEditing} defaultService="editing" />
     </main>

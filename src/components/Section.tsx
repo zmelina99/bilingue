@@ -23,6 +23,8 @@ type Props = {
   flip?: boolean;
   /** Replaces the top padding with 48px (for a section that follows closely related content). */
   closeToPrevious?: boolean;
+  /** Split layout only: centres the aside vertically against the text column (md and up). */
+  centerAside?: boolean;
 };
 
 // Every section is either "split" (aside) or "full" (heading row, then content).
@@ -41,6 +43,7 @@ export default function Section({
   titleColor,
   flip,
   closeToPrevious,
+  centerAside,
 }: Props) {
   const band = tone === "surface" ? "bg-surface" : "";
   const isCentered = alignment === "center";
@@ -121,7 +124,7 @@ export default function Section({
                 {children}
               </div>
             </div>
-            <div className={`-mt-3 md:mt-0 md:col-span-7 ${flip ? "md:col-start-1 md:row-start-1" : "md:col-start-6"} section__aside`}>{aside}</div>
+            <div className={`-mt-3 md:mt-0 md:col-span-7 ${flip ? "md:col-start-1 md:row-start-1" : "md:col-start-6"} ${centerAside ? "md:self-center" : ""} section__aside`}>{aside}</div>
           </div>
         ) : (
           <>
