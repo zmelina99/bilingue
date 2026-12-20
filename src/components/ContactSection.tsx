@@ -12,11 +12,14 @@ import { CONTACT_SECTION_ID } from "@/lib/contact-anchor";
 export default async function ContactSection({
   inquiryLabel,
   defaultService,
+  note,
 }: {
   /** Short CTA label (e.g. "Unterricht anfragen"); falls back to the email address. */
   inquiryLabel?: string;
   /** Service preselected in the form; omit to leave it unselected. */
   defaultService?: Service;
+  /** Small print under the form, e.g. the towns served (local SEO). */
+  note?: string;
 }) {
   const [lang, { contact: t, contactForm }] = await Promise.all([
     getLocale(),
@@ -67,6 +70,11 @@ export default async function ContactSection({
               aside={<ContactDetails />}
             />
           </div>
+          {note && (
+            <p className="mt-8 max-w-3xl text-sm leading-relaxed text-foreground/85 contact__note">
+              {note}
+            </p>
+          )}
         </div>
       </div>
     </section>

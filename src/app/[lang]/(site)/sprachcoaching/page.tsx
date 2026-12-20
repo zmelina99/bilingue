@@ -59,14 +59,17 @@ export default async function CoursesPage() {
           }}
           className="md:grid-cols-3 courses__services"
         />
-        <p className="body-text mt-10 max-w-3xl courses__region">{regionText(courses.region)}</p>
       </ServiceIntro>
 
       <PortraitSection />
 
       <RatesSection section="courses" />
 
-      <ContactSection inquiryLabel={cta.requestLessons} defaultService="coaching" />
+      <ContactSection
+        inquiryLabel={cta.requestLessons}
+        defaultService="coaching"
+        note={regionText(courses.region)}
+      />
     </main>
   );
 }

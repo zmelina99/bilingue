@@ -34,7 +34,7 @@ export default async function Home() {
               Below md this wrapper is display: contents, so its children and
               the single artwork <figure> share one column ordered by `order-*`. */}
           <div className="flex flex-col max-md:contents md:col-span-7 home__content">
-            <h1 className="order-2 heading-1 text-[2.5rem]! sm:text-[2.75rem]! lg:text-[3.5rem]! 2xl:text-[4rem]! text-balance home__title">
+            <h1 className="order-2 heading-1 text-[1.875rem]! min-[400px]:text-[2.25rem]! sm:text-[2.75rem]! lg:text-[3.5rem]! 2xl:text-[4rem]! text-balance hyphens-auto wrap-break-word home__title">
               {hero.title}{" "}
               <span className="text-primary-800 home__title-accent">
                 {hero.accent}
