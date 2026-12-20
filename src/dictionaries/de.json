@@ -117,7 +117,7 @@
           "pageText": {
             "paragraphs": [
               "Im Französischunterricht kommt Ihnen zugute, dass ich zweisprachig zwischen Biel und Lausanne aufgewachsen bin. Deutsch und Französisch sind für mich gleichermassen Muttersprache. Wo die Sprachen auseinandergehen, etwa in der Grammatik, erkläre ich Ihnen den Unterschied deshalb aus beiden Blickwinkeln.",
-              "Vielleicht braucht Ihr Kind Nachhilfe, weil es im Französisch den Anschluss verloren hat. Oder Sie möchten Ihr Schulfranzösisch nach Jahren in einem Französischkurs für Erwachsene wieder aufbauen. Die Lektionen vor Ort finden im Aeugstertal statt, etwa für Lernende aus Aeugst am Albis oder Affoltern am Albis. Online ist der Unterricht unabhängig vom Wohnort möglich."
+              "Vielleicht braucht Ihr Kind Nachhilfe, weil es im Französisch den Anschluss verloren hat. Oder Sie möchten Ihr Schulfranzösisch nach Jahren in einem Französischkurs für Erwachsene wieder aufbauen."
             ]
           }
         },
@@ -133,7 +133,7 @@
           "pageText": {
             "paragraphs": [
               "Ein Konversationskurs lohnt sich, wenn Sie viel verstehen, im Gespräch aber nach Worten suchen. Auch wer nach dem Umzug in die Schweiz Schweizerdeutsch nicht nur hören, sondern auch sprechen möchte, ist hier richtig. Im Einzelunterricht haben Sie die ganze Lektion Zeit zum Reden.",
-              "Geht es in der Konversation um einen Roman oder einen Zeitungsartikel, sprechen Sie mit einer Leserin: Ich verfolge zeitgenössische Literatur sowie die nationale und internationale Presse. Teilnehmende aus Aeugst am Albis und Affoltern am Albis treffe ich im Aeugstertal. Von weiter weg ist die Teilnahme online möglich."
+              "Geht es in der Konversation um einen Roman oder einen Zeitungsartikel, sprechen Sie mit einer Leserin: Ich verfolge zeitgenössische Literatur sowie die nationale und internationale Presse."
             ]
           }
         }
@@ -141,6 +141,7 @@
       "headline": "Individuelles Sprachcoaching, Nachhilfe und Konversation.",
       "audience": "Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats."
     },
+    "region": "Die Lektionen vor Ort finden bei mir zu Hause im Aeugstertal statt, für Lernende aus {towns}. Online ist der Unterricht unabhängig vom Wohnort möglich.",
     "rates": {
       "title": "Tarife",
       "intro": "Meine Tarife hängen von der Art meiner Leistung ab. Immer garantiere ich jedoch für höchste Qualität und besten Service, ob ich mit Schüler:innen oder Erwachsenen arbeite.",

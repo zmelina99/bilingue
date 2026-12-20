@@ -170,3 +170,29 @@ export const featuredClients: Client[] = featuredClientIds.map((id) => {
   if (!client) throw new Error(`Unknown featured client id: ${id}`);
   return client;
 });
+
+// Towns around the Aeugstertal that the language-coaching students come from
+// (supplied by the client). Lessons are in person at the owner's home.
+export const serviceRegion = [
+  "Aeugst am Albis",
+  "Affoltern am Albis",
+  "Bonstetten",
+  "Hausen am Albis",
+  "Hedingen",
+  "Kappel am Albis",
+  "Knonau",
+  "Maschwanden",
+  "Mettmenstetten",
+  "Obfelden",
+  "Ottenbach",
+  "Rifferswil",
+  "Stallikon",
+  "Wettswil am Albis",
+];
+
+/** "A, B und C" */
+export const regionText = (template: string) =>
+  template.replace(
+    "{towns}",
+    `${serviceRegion.slice(0, -1).join(", ")} und ${serviceRegion[serviceRegion.length - 1]}`,
+  );

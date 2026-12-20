@@ -8,7 +8,8 @@ import RatesSection from "@/components/RatesSection";
 import { sectionSegment, serviceSections, servicePath, type ServiceSection } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { alternatesFor } from "@/lib/site";
-import { serviceSchema } from "@/lib/structured-data";
+import { regionText } from "@/data/business";
+import { coursesAreaServed, serviceSchema } from "@/lib/structured-data";
 
 // One standalone page per service. It shows the same text as the "Mehr erfahren"
 // dialog on the section page; opening the URL directly (or from a search result)
@@ -72,6 +73,7 @@ export default async function ServicePage({
             description: item.body,
             section: sectionName,
             sectionPath: `/${sectionSegment[section]}`,
+            ...(isCourses ? { area: coursesAreaServed } : {}),
           }).map(({ "@context": _ctx, ...rest }) => rest),
         }}
       />
@@ -104,6 +106,7 @@ export default async function ServicePage({
               {pageText?.paragraphs.map((paragraph, i) => (
                 <p key={`page-${i}`}>{paragraph}</p>
               ))}
+              {isCourses && <p>{regionText(dictionary.courses.region)}</p>}
               {pageText?.bullets && pageText.bullets.length > 0 && (
                 <ul className="space-y-2 service-page__list">
                   {pageText.bullets.map((bullet, i) => (

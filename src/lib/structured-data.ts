@@ -1,4 +1,4 @@
-import { brand, contact } from "@/data/business";
+import { brand, contact, serviceRegion } from "@/data/business";
 import { siteUrl } from "@/lib/site";
 
 // Facts only: everything here comes from the manuscript (address, contact, owner)
@@ -8,6 +8,12 @@ export const businessId = `${siteUrl}/#business`;
 const areaServed = [
   { "@type": "Place", name: "Aeugstertal" },
   { "@type": "Place", name: "Affoltern am Albis" },
+];
+
+// Language coaching is in person at home, for students from the surrounding towns.
+export const coursesAreaServed = [
+  { "@type": "Place", name: "Aeugstertal" },
+  ...serviceRegion.map((name) => ({ "@type": "Place", name })),
 ];
 
 export const localBusiness = (lang: string, description: string) => ({
@@ -38,6 +44,7 @@ export const serviceSchema = ({
   description,
   section,
   sectionPath,
+  area = areaServed,
 }: {
   lang: string;
   path: string;
@@ -45,6 +52,7 @@ export const serviceSchema = ({
   description: string;
   section: string;
   sectionPath: string;
+  area?: typeof areaServed;
 }) => [
   {
     "@context": "https://schema.org",
@@ -54,7 +62,7 @@ export const serviceSchema = ({
     url: `${siteUrl}/${lang}${path}`,
     inLanguage: lang,
     provider: { "@id": businessId },
-    areaServed,
+    areaServed: area,
   },
   {
     "@context": "https://schema.org",

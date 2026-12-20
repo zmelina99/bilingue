@@ -46,7 +46,7 @@ export default function Hero({
         {/* Hero text — left column on desktop, first on mobile.
             At lg+ a left pad clears the full width of the diagonal sprig so the
             text never overlaps it. */}
-        <div className="@container md:col-span-6 md:col-start-1 md:row-start-1 relative z-10 lg:col-span-6 lg:pl-[110px] xl:pl-[130px] hero__content">
+        <div className="@container md:col-span-6 md:col-start-1 md:row-start-1 relative z-10 lg:col-span-6 lg:pl-20 hero__content">
           {/* Phones: small mirrored sprig above the title, top right (as on the section pages). */}
           <Image
             src="/iris-sprig.png"
@@ -59,7 +59,7 @@ export default function Hero({
           />
           {eyebrow && <p className="eyebrow text-primary-800 hero__eyebrow">{eyebrow}</p>}
 
-          <h1 className={`${eyebrow ? "mt-3" : ""} heading-2 text-balance [hyphens:none] [overflow-wrap:break-word] hero__title`}>
+          <h1 className={`${eyebrow ? "mt-3" : ""} heading-2 text-[length:min(3rem,9cqw)]! text-balance [hyphens:none] [overflow-wrap:break-word] hero__title`}>
             {title}
           </h1>
 

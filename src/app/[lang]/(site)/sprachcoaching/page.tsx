@@ -4,6 +4,7 @@ import ServiceIntro from "@/components/ServiceIntro";
 import PortraitSection from "@/components/PortraitSection";
 import RatesSection from "@/components/RatesSection";
 import ServiceList from "@/components/ServiceList";
+import { regionText } from "@/data/business";
 import { serviceSections } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
 import { alternatesFor } from "@/lib/site";
@@ -58,6 +59,7 @@ export default async function CoursesPage() {
           }}
           className="md:grid-cols-3 courses__services"
         />
+        <p className="body-text mt-10 max-w-3xl courses__region">{regionText(courses.region)}</p>
       </ServiceIntro>
 
       <PortraitSection />
