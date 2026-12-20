@@ -29,7 +29,7 @@ export default async function Logo({
         className={`logo__image h-10 w-auto transition-transform ${tone === "light" ? "brightness-0 invert" : ""} duration-500 ease-soft motion-safe:group-hover:-rotate-6`}
       />
       <span className="flex flex-col leading-none logo__text">
-        <span className={`logo__name font-[family-name:var(--font-logo)] text-[20px] font-bold tracking-tight whitespace-nowrap ${tone === "light" ? "text-white" : "text-foreground"}`}>
+        <span className={`logo__name font-[family-name:var(--font-logo)] text-[clamp(14px,4.4vw,20px)] font-bold tracking-tight whitespace-nowrap ${tone === "light" ? "text-white" : "text-foreground"}`}>
           {brand.name}. {brand.tagline}
         </span>
         <span className={`logo__descriptor mt-[6px] block font-[family-name:var(--font-logo)] text-[10px] font-normal tracking-[0.08em] whitespace-nowrap uppercase ${tone === "light" ? "text-white/60" : "text-secondary"}`}>

@@ -1,10 +1,10 @@
 import type { StaticImageData } from "next/image";
-import deutschArt from "@/assets/art/ancher-reading.jpg";
-import franzoesischArt from "@/assets/art/chapbook.jpg";
-import konversationArt from "@/assets/art/tea-conversation.jpg";
-import korrektoratArt from "@/assets/art/mucha-reading.jpg";
-import lektoratArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
-import abschlussArt from "@/assets/art/library.jpg";
+import deutschArt from "@/assets/art/klee-black-columns.jpg";
+import franzoesischArt from "@/assets/art/monet-water-lilies.jpg";
+import konversationArt from "@/assets/art/zandomeneghi-tea.jpg";
+import korrektoratArt from "@/assets/art/SAAM-1971.170_1.jpg";
+import lektoratArt from "@/assets/art/manet-le-chemin-de-fer.jpg";
+import abschlussArt from "@/assets/art/cubism-and-mind.png";
 
 // Each service has its own URL: /{lang}/{section}/{slug}. The order matches the
 // items in the dictionary (de.json: courses.offer.items, editing.services.items).
@@ -24,9 +24,9 @@ export const serviceSections: Record<ServiceSection, ServiceMeta[]> = {
     { slug: "konversationskurse", image: konversationArt },
   ],
   editing: [
-    { slug: "korrektorat", image: korrektoratArt, imageClassName: "object-[50%_32%]" },
+    { slug: "korrektorat", image: korrektoratArt, imageClassName: "object-[50%_45%]" },
     { slug: "lektorat", image: lektoratArt, imageClassName: "object-[50%_40%]" },
-    { slug: "abschlussarbeiten", image: abschlussArt, imageClassName: "object-[60%_50%]" },
+    { slug: "abschlussarbeiten", image: abschlussArt, imageClassName: "object-[60%_0%]" },
   ],
 };
 

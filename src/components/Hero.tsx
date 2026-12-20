@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import MediaImage from "@/components/MediaImage";
 
 type Props = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   actions?: ReactNode;
   image: StaticImageData;
@@ -47,10 +47,10 @@ export default function Hero({
             At lg+ a left pad clears the full width of the diagonal sprig so the
             text never overlaps it. */}
         <div className="md:col-span-5 md:col-start-1 md:row-start-1 lg:col-span-6 lg:pl-[180px] xl:pl-[220px] hero__content">
-          <p className="eyebrow text-primary-800 hero__eyebrow">{eyebrow}</p>
+          {eyebrow && <p className="eyebrow text-primary-800 hero__eyebrow">{eyebrow}</p>}
 
           <h1
-            className="mt-3 heading-hero md:text-[clamp(2.5rem,5.4vw,5.25rem)]! lg:text-[clamp(2.5rem,4.2vw,5.25rem)]! text-balance [hyphens:none] hero__title"
+            className={`${eyebrow ? "mt-3" : "-translate-y-6"} heading-hero md:text-[clamp(2.5rem,5.4vw,5.25rem)]! lg:text-[clamp(2.5rem,4.2vw,5.25rem)]! text-balance [hyphens:none] hero__title`}
           >
             {title}
           </h1>

@@ -82,24 +82,24 @@
    hero: page hero H1 · 1: landing H1 · 2: section titles ·
    3: compact titles (collapsible sections, clients, modals) · 4: card/group titles. */
 @utility heading-hero {
-  @apply font-title leading-[1.02] font-semibold tracking-tight;
+  @apply font-heading leading-[1.02] font-bold tracking-tight;
   font-size: clamp(2.5rem, 6vw, 5.25rem);
 }
 
 @utility heading-1 {
-  @apply font-title text-[2.25rem] leading-[1.1] font-semibold tracking-tight sm:text-4xl lg:text-5xl 2xl:text-6xl;
+  @apply font-heading text-[2.25rem] leading-[1.1] font-bold tracking-tight sm:text-4xl lg:text-5xl 2xl:text-6xl;
 }
 
 @utility heading-2 {
-  @apply font-title text-3xl leading-[1.1] font-semibold tracking-tight md:text-4xl lg:text-5xl;
+  @apply font-heading text-3xl leading-[1.1] font-bold tracking-tight md:text-4xl lg:text-5xl;
 }
 
 @utility heading-3 {
-  @apply font-title text-2xl leading-tight font-semibold tracking-tight md:text-3xl;
+  @apply font-heading text-2xl leading-tight font-bold tracking-tight md:text-3xl;
 }
 
 @utility heading-4 {
-  @apply font-title text-xl leading-snug font-semibold md:text-2xl;
+  @apply font-heading text-xl leading-snug font-bold md:text-2xl;
 }
 
 /* Larger paragraph that opens a section (portrait). */

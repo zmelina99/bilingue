@@ -92,116 +92,50 @@
         {
           "title": "Deutschunterricht",
           "body": "Mein Deutschunterricht richtet sich an Kinder, Jugendliche und Erwachsene, die Deutsch als Muttersprache oder als Zweitsprache lernen.",
-          "imageAlt": "Zwei junge Frauen lesen an einem Tisch ein Buch (Gemälde, Michael Ancher, 1917)",
+          "imageAlt": "Abstrakte Aquarell-Landschaft mit schwarzen Säulen und Architekturformen in Pastelltönen (Gemälde, Paul Klee, 1919)",
           "details": {
             "paragraphs": [
               "Meine Deutschkurse sind sowohl für Erwachsene als auch für Schüler:innen der Unter- und Mittelstufe, der Ober- und Gymnasialstufe konzipiert. Als Muttersprachlerin unterstütze ich sie in den Bereichen Rechtschreibung, Grammatik, Satzlehre sowie Lese- und Textverständnis. Auf Wunsch bereite ich sie zudem auf die Zentrale Aufnahmeprüfung (ZAP) für das Lang- oder Kurzgymnasium sowie auf die Matura vor. Mein Angebot umfasst ausserdem Deutschkurse für Expats und Personen, die sich auf die Einbürgerung vorbereiten. Die Kurse finden einzeln oder in Kleingruppen, persönlich oder online statt."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Nachhilfe und Prüfungsvorbereitung",
-              "paragraphs": [
-                "Wenn Rechtschreibung, Grammatik oder Satzlehre in der Schule Mühe bereiten, ist Nachhilfe im Privatunterricht oft der direkteste Weg. Ich stimme den Unterricht auf das Sprachniveau, die Lernziele und die persönlichen Bedürfnisse der Schüler:innen ab, von der Unterstufe bis zur Gymnasialstufe. Wir arbeiten dort, wo es hakt, und trainieren das Lese- und Textverständnis ebenso wie den Wortschatz. Die Prüfungsvorbereitung für die ZAP und die Matura gehört auf Wunsch dazu, ob für das Langgymnasium oder das Kurzgymnasium."
-              ]
-            },
-            {
-              "heading": "Deutsch als Muttersprache und als Zweitsprache",
-              "paragraphs": [
-                "Wer Deutsch als Muttersprache spricht, festigt bei mir Rechtschreibung, Grammatik und Satzlehre und übt, Texte zu verstehen und klar zu schreiben. Wer Deutsch als Zweitsprache lernt, baut Wortschatz, Aussprache und Ausdruck Schritt für Schritt auf. Als Muttersprachlerin begleite ich beide Wege."
-              ]
-            },
-            {
-              "heading": "Für Erwachsene, Expats und Einbürgerung",
-              "paragraphs": [
-                "Auch Erwachsene lernen bei mir Deutsch, als Zweitsprache oder um ihren Wortschatz und ihren Ausdruck zu erweitern. Der Deutschkurs für Expats und für Personen, die sich auf die Einbürgerung vorbereiten, richtet sich nach Ihrem Niveau und Ihrem Alltag. Wer zusätzlich das freie Sprechen üben möchte, kann einen Konversationskurs besuchen."
-              ]
-            },
-            {
-              "heading": "Wo und wie",
-              "paragraphs": [
-                "Der Deutschunterricht findet im Aeugstertal oder online statt. Ich unterrichte Schüler:innen und Erwachsene aus Aeugst am Albis, Affoltern am Albis und dem Aeugstertal; online sind Sie nicht an Ihren Wohnort gebunden. Sie können zwischen Einzelunterricht und Gruppenunterricht wählen: In der Kleingruppe lernen zwei bis vier Personen zusammen. Eine Lektion dauert in der Unterstufe 45 Minuten, in der Mittel-, Ober- und Gymnasialstufe sowie für Erwachsene 60 Minuten."
-              ]
-            },
-            {
-              "heading": "Anmeldung",
-              "paragraphs": [
-                "Sie melden sich telefonisch, per E-Mail oder über das Kontaktformular an. Bei minderjährigen Schüler:innen übernehmen das die Erziehungsberechtigten. Die Unterrichtstermine vereinbaren wir gemeinsam. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "In meinen Deutschunterricht fliesst eine weitere Tätigkeit ein: Ich bilde angehende Korrektor:innen in Grammatik aus. Ob Nachhilfe oder Prüfungsvorbereitung: Sie lernen bei jemandem, der Grammatik auch auf Fachniveau unterrichtet. Wie tief wir einsteigen, richtet sich nach Ihrem Niveau und Ihren Zielen.",
+              "Im Gruppenunterricht lernen zwei bis vier Personen gemeinsam, was sich etwa für Geschwister oder Freund:innen anbietet. Ich unterrichte Schüler:innen und Erwachsene aus Aeugst am Albis, Affoltern am Albis und dem ganzen Aeugstertal."
+            ]
+          }
         },
         {
           "title": "Französischunterricht",
           "body": "Mein Französischunterricht richtet sich an Kinder, Jugendliche und Erwachsene, die Französisch als Fremdsprache lernen.",
-          "imageAlt": "Jugendstil-Plakat mit einer lesenden Frau in Blau (William H. Bradley)",
+          "imageAlt": "Seerosenteich mit rosa und weissen Blüten (Gemälde, Claude Monet, 1914–1917)",
           "details": {
             "paragraphs": [
               "Meine Französischkurse sind insbesondere für Schüler:innen der Mittel-, Ober- und Gymnasialstufe konzipiert. Als Muttersprachlerin unterstütze ich sie gezielt beim Vertiefen ihrer Grammatikkenntnisse sowie beim Training des Lese- und Textverständnisses und der Aussprache. Zudem bereite ich sie auf Wunsch auf die Maturitätsprüfung vor. Auch Französischkurse für Erwachsene gehören zu meinem Angebot. Die Kurse finden einzeln oder in Kleingruppen, persönlich oder online statt."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Französisch lernen und vertiefen",
-              "paragraphs": [
-                "Ich unterrichte Französisch als Muttersprachlerin und passe den Unterricht an Sprachniveau und Lernziele an. Schüler:innen der Mittel-, Ober- und Gymnasialstufe vertiefen bei mir Grammatik und Wortschatz, trainieren Lese- und Textverständnis sowie Aussprache und werden auf Wunsch auf die Maturitätsprüfung vorbereitet. Als Nachhilfe in Französisch hilft der Unterricht auch dann, wenn es in der Schule nicht rund läuft. Wir üben, was Sie oder Ihr Kind gerade brauchen, ob Verbformen, Satzbau oder Aussprache."
-              ]
-            },
-            {
-              "heading": "Für Erwachsene",
-              "paragraphs": [
-                "Auch Erwachsene sind bei mir im Französischkurs willkommen, Anfänger:innen ebenso wie Fortgeschrittene. Der Kurs richtet sich nach Ihrem Niveau und Ihren Zielen. Wer vor allem sprechen möchte, findet im Konversationskurs den passenden Rahmen."
-              ]
-            },
-            {
-              "heading": "Wo und wie",
-              "paragraphs": [
-                "Der Französischunterricht findet im Aeugstertal oder online statt. Ich unterrichte Schüler:innen und Erwachsene aus Aeugst am Albis, Affoltern am Albis und dem Aeugstertal; online ist der Unterricht auch von weiter weg möglich. Sie können zwischen Einzelunterricht und Gruppenunterricht in der Kleingruppe mit zwei bis vier Personen wählen. Eine Lektion dauert für die Mittel-, Ober- und Gymnasialstufe sowie für Erwachsene 60 Minuten."
-              ]
-            },
-            {
-              "heading": "Anmeldung",
-              "paragraphs": [
-                "Sie erreichen mich telefonisch, per E-Mail oder über das Kontaktformular. Bei minderjährigen Schüler:innen melden die Erziehungsberechtigten an. Die Termine legen wir gemeinsam fest. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "Im Französischunterricht kommt Ihnen zugute, dass ich zweisprachig zwischen Biel und Lausanne aufgewachsen bin. Deutsch und Französisch sind für mich gleichermassen Muttersprache. Wo die Sprachen auseinandergehen, etwa in der Grammatik, erkläre ich Ihnen den Unterschied deshalb aus beiden Blickwinkeln.",
+              "Vielleicht braucht Ihr Kind Nachhilfe, weil es im Französisch den Anschluss verloren hat. Oder Sie möchten Ihr Schulfranzösisch nach Jahren in einem Französischkurs für Erwachsene wieder aufbauen. Die Lektionen vor Ort finden im Aeugstertal statt, etwa für Lernende aus Aeugst am Albis oder Affoltern am Albis. Online ist der Unterricht unabhängig vom Wohnort möglich."
+            ]
+          }
         },
         {
           "title": "Konversationskurse",
           "body": "Meine Konversationskurse richten sich an alle, die ihre mündlichen Sprachkenntnisse in Deutsch, Schweizerdeutsch oder Französisch verbessern möchten.",
-          "imageAlt": "Zwei Frauen im Gespräch beim Tee (Gemälde, Federico Zandomeneghi, um 1892)",
+          "imageAlt": "Drei Frauen im Gespräch beim Tee (Pastell, Federico Zandomeneghi, um 1892)",
           "details": {
             "paragraphs": [
               "Unabhängig von der gewählten Sprache orientiere ich mich am individuellen Sprachniveau sowie an den persönlichen Bedürfnissen und Interessen meiner Kursteilnehmenden. Der Gesprächsinhalt kann von Alltagssituationen, dem beruflichen Umfeld und persönlichen Interessen bis hin zu aktuellen gesellschaftlichen Themen reichen. Auch literarische Texte, Kurzgeschichten oder Zeitungsartikel können als Grundlage für die Konversation dienen. Die Kurse werden individuell gestaltet und finden persönlich oder online statt."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Sprechen im Alltag und im Beruf",
-              "paragraphs": [
-                "Im Konversationskurs steht das freie Sprechen im Mittelpunkt, auf Deutsch, Schweizerdeutsch oder Französisch. Ich richte mich nach Ihrem Sprachniveau, Ihren Bedürfnissen und Ihren Interessen. Gesprochen wird über Alltagssituationen, über Ihr berufliches Umfeld oder über aktuelle Themen. Auch ein literarischer Text, eine Kurzgeschichte oder ein Zeitungsartikel kann den Einstieg bieten. Dabei trainieren Sie Ihre Aussprache und erweitern ganz nebenbei Ihren Wortschatz."
-              ]
-            },
-            {
-              "heading": "Individuell gestaltet",
-              "paragraphs": [
-                "Kein Konversationskurs gleicht dem anderen. Ob Sie Ihr Deutsch, Ihr Schweizerdeutsch oder Ihr Französisch verbessern möchten: Sie bestimmen mit, worüber wir sprechen. Dabei achte ich auf Ihre Aussprache und erweitere mit Ihnen Ihren Wortschatz."
-              ]
-            },
-            {
-              "heading": "Wo und wie",
-              "paragraphs": [
-                "Der Konversationskurs findet im Einzelunterricht statt, im Aeugstertal oder online. Ich unterrichte Lernende aus Aeugst am Albis, Affoltern am Albis und dem Aeugstertal; online können Sie von überall teilnehmen. Eine Lektion dauert 60 Minuten."
-              ]
-            },
-            {
-              "heading": "Anmeldung",
-              "paragraphs": [
-                "Sie erreichen mich telefonisch, per E-Mail oder über das Kontaktformular. Die Termine legen wir gemeinsam fest. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "Ein Konversationskurs lohnt sich, wenn Sie viel verstehen, im Gespräch aber nach Worten suchen. Auch wer nach dem Umzug in die Schweiz Schweizerdeutsch nicht nur hören, sondern auch sprechen möchte, ist hier richtig. Im Einzelunterricht haben Sie die ganze Lektion Zeit zum Reden.",
+              "Geht es in der Konversation um einen Roman oder einen Zeitungsartikel, sprechen Sie mit einer Leserin: Ich verfolge zeitgenössische Literatur sowie die nationale und internationale Presse. Teilnehmende aus Aeugst am Albis und Affoltern am Albis treffe ich im Aeugstertal. Von weiter weg ist die Teilnahme online möglich."
+            ]
+          }
         }
       ],
       "headline": "Sprachunterricht im Aeugstertal.",
@@ -293,127 +227,59 @@
     },
     "services": {
       "title": "Meine Leistungen",
-      "imageAlt": "Jugendstil-Druck einer lesenden Frau in ornamentalem Rahmen (Alfons Mucha, 1901)",
+      "imageAlt": "Schwarz-weisser Holzstich eines lesenden Kindes mit grossem Buch",
       "items": [
         {
           "title": "Korrektorat",
           "body": "Mein Korrektorat überprüft und korrigiert Ihre deutschen und französischen Texte und Übersetzungen grammatikalisch und gestalterisch.",
-          "imageAlt": "Jugendstil-Druck einer lesenden Frau in ornamentalem Rahmen (Alfons Mucha, 1901)",
+          "imageAlt": "Schwarz-weisser Holzstich eines lesenden Kindes mit grossem Buch",
           "details": {
             "paragraphs": [
               "Die Überprüfung Ihres Textes reicht vom Manuskript über die Fahne, das Layout, das Gut zum Druck bis zur Revision. Dabei kontrolliere ich nicht nur die Orthografie, Grammatik, Interpunktion und Syntax. Ich beachte auch die Einheitlichkeit der Begriffe, entwirre Ungereimtheiten und mache mir ein Bild von der Typografie. Damit Ihre Botschaft von A bis Z korrekt ist."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Was ich korrigiere",
-              "paragraphs": [
-                "Ich überprüfe, kontrolliere und korrigiere deutsche und französische Texte und Übersetzungen, ohne sie inhaltlich umzuschreiben. Weil ich perfekt zweisprachig bin, arbeite ich in beiden Sprachen. Als Korrektorin arbeite ich für Unternehmen, Verlage, Werbeagenturen und Textbüros in der Deutsch- und Westschweiz."
-              ]
-            },
-            {
-              "heading": "Genau hinschauen",
-              "paragraphs": [
-                "Beim Korrektorat zählt jedes Detail. Ich achte auf die Einheitlichkeit der Begriffe, entwirre Ungereimtheiten und mache mir ein Bild von der Typografie, bevor Ihr Text in den Druck geht."
-              ]
-            },
-            {
-              "heading": "Korrektorat oder Lektorat?",
-              "paragraphs": [
-                "Das Korrektorat sorgt für einen fehlerfreien Text in Orthografie, Grammatik, Interpunktion, Syntax und Typografie. Geht es zusätzlich um Stil, Tonalität und Aufbau, ist das Lektorat die richtige Wahl. Wenn Sie unsicher sind, was Ihr Text braucht, schreiben Sie mir."
-              ]
-            },
-            {
-              "heading": "Erfahrung",
-              "paragraphs": [
-                "Ich bin seit 2002 als Sprachen- und Textspezialistin tätig, bilde angehende Korrektor:innen in Grammatik aus und bin Expertin der eidgenössischen Korrektorenprüfung."
-              ]
-            },
-            {
-              "heading": "Offerte",
-              "paragraphs": [
-                "Für umfangreiche Aufträge unterbreite ich Ihnen gerne eine Offerte. Für NGO und für Studierende gelten Sondertarife. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "Wer mir einen Text fürs Korrektorat anvertraut, arbeitet mit einer Korrektorin, die selbst als Expertin bei der eidgenössischen Korrektorenprüfung mitwirkt. Seit 2002 arbeite ich freischaffend für Unternehmen und Agenturen, mit einem Schwerpunkt in der Romandie. Französische Texte korrigiere ich als Muttersprachlerin ebenso genau wie deutsche.",
+              "Ein Fehler, der erst nach dem Druck auffällt, lässt sich nur mit grossem Aufwand beheben. Darum braucht es vorher einen zweiten, geschulten Blick. Stil und Tonalität gehören übrigens nicht zum Korrektorat, sondern zu meinem Lektorat."
+            ]
+          }
         },
         {
           "title": "Lektorat",
           "body": "Mein Lektorat begutachtet Ihre deutschen und französischen Texte und Übersetzungen im Hinblick auf Inhalt, Stil, Tonalität, Aussagekraft und Logik.",
-          "imageAlt": "Zwei Frauen an einem Tisch, eine liest in einem Buch (Gemälde, Thomas Wilmer Dewing, 1897)",
+          "imageAlt": "Eine Frau mit Buch und ein Mädchen vor einem Eisengitter (Gemälde, Édouard Manet, «Die Eisenbahn», 1873)",
           "details": {
             "paragraphs": [
               "Ihr Text wird im Lektorat als ein Gesamtwerk behandelt, das bis in alle Einzelheiten stimmig sein soll. Auf Wunsch bereinige ich über die Begutachtung hinaus einzelne Sätze, ganze Passagen oder den gesamten Text. Oder ich schreibe die Vorlage um, kürze oder verlängere Abschnitte sinngemäss und liefere Ihnen einen Text, der auch komplexe Botschaften einfach transportiert."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Mehr als Fehlerkorrektur",
-              "paragraphs": [
-                "Im Lektorat behandle ich Ihren Text als Gesamtwerk. Ich beurteile Inhalt, Stil, Tonalität, Aussagekraft und Logik Ihrer deutschen und französischen Texte und Übersetzungen, für Unternehmen, Verlage, Werbeagenturen und Textbüros. Dank meiner Grundausbildung in Werbung (SAWI) kenne ich auch die Anforderungen werblicher Texte."
-              ]
-            },
-            {
-              "heading": "Sie bestimmen, wie weit ich gehe",
-              "paragraphs": [
-                "Je nach Wunsch begutachte ich Ihren Text, bereinige einzelne Sätze oder ganze Passagen oder schreibe die Vorlage um, kürze oder verlängere Abschnitte. So lektoriere ich Ihren Text, bis er auch komplexe Botschaften einfach transportiert."
-              ]
-            },
-            {
-              "heading": "Texte für die Westschweiz",
-              "paragraphs": [
-                "Wer in der Westschweiz kommuniziert, braucht Texte, die auf Französisch ebenso überzeugen wie auf Deutsch. Ich bin zweisprachig zwischen Biel und Lausanne aufgewachsen und lektoriere Texte und Übersetzungen für Unternehmen und Verlage in der Deutsch- und Westschweiz."
-              ]
-            },
-            {
-              "heading": "Lektorat oder Korrektorat?",
-              "paragraphs": [
-                "Soll Ihr Text vor allem formal geprüft werden, genügt oft das Korrektorat. Geht es auch um Inhalt, Stil und Logik, ist das Lektorat der richtige Weg."
-              ]
-            },
-            {
-              "heading": "Offerte",
-              "paragraphs": [
-                "Für umfangreiche Aufträge unterbreite ich Ihnen gerne eine Offerte. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "Beim Lektorat von Werbetexten hilft mir meine Grundausbildung in Werbung (SAWI). Ich weiss, worauf es ankommt, wenn wenige Worte eine Zielgruppe erreichen müssen. Als Lektorin arbeite ich für Werbeagenturen und Textbüros ebenso wie für Verlage und Unternehmen.",
+              "Ein Text kann fehlerfrei sein und bei seinen Leser:innen trotzdem nicht ankommen. Genau dort setzt ein Lektorat an. Ist die Botschaft klar, empfiehlt sich vor der Veröffentlichung noch ein Korrektorat, damit auch Rechtschreibung und Interpunktion stimmen."
+            ]
+          }
         },
         {
           "title": "Abschlussarbeiten",
           "body": "Mein Lektorat verleiht Ihrer Bachelor- oder Masterarbeit den letzten sprachlichen und formalen Schliff.",
-          "imageAlt": "Drei Männer in einer Bibliothek lesen gemeinsam eine Zeitung (Illustration)",
+          "imageAlt": "Kubistisch-abstrakter Kopf mit geometrischen Formen in kräftigen Farben (Gemälde, «Cubism and Mind»)",
           "details": {
             "paragraphs": [
               "Ich überprüfe Ihre Abschlussarbeit hinsichtlich Rechtschreibung, Grammatik, Interpunktion und Syntax, achte auf einen einheitlichen Schreibstil und eine klare und verständliche Ausdrucksweise. Dabei optimiere ich bei Bedarf auch Satzbau und Formulierungen, ohne Ihren persönlichen Schreibstil zu verändern. Zusätzlich kontrolliere ich die Einheitlichkeit der Schreibweisen und korrigiere auf Wunsch Layout und Formatierung."
             ]
           },
-          "pageSections": [
-            {
-              "heading": "Für Studierende",
-              "paragraphs": [
-                "Mein Lektorat richtet sich an Studierende, die ihre Bachelorarbeit, Masterarbeit oder Diplomarbeit auf Deutsch oder Französisch sprachlich und formal abrunden möchten. Ich achte auf einen einheitlichen Schreibstil und eine klare Ausdrucksweise, ohne Ihren persönlichen Schreibstil zu verändern. Auf Wunsch kümmere ich mich auch um Layout und Formatierung."
-              ]
-            },
-            {
-              "heading": "Der letzte Schliff vor der Abgabe",
-              "paragraphs": [
-                "Eine Abschlussarbeit ist ein langer Text, in dem sich leicht Uneinheitlichkeiten einschleichen. Ich überprüfe Rechtschreibung, Grammatik, Interpunktion und Syntax und kontrolliere die Einheitlichkeit der Schreibweisen. Wo es nötig ist, optimiere ich Satzbau und Formulierungen, damit Ihre Gedanken klar und verständlich ankommen."
-              ]
-            },
-            {
-              "heading": "Ihr Stil bleibt Ihrer",
-              "paragraphs": [
-                "Es ist Ihre Arbeit, und das soll sie bleiben. Ich verändere Ihren persönlichen Schreibstil nicht, sondern begleite Sie sprachlich und formal bis zur Abgabe."
-              ]
-            },
-            {
-              "heading": "Sondertarif für Studierende",
-              "paragraphs": [
-                "Für Studierende gilt ein Sondertarif. Für umfangreiche Arbeiten wie eine Masterarbeit unterbreite ich die Tarife gerne auf Anfrage. Die Tarife finden Sie weiter unten auf dieser Seite."
-              ]
-            }
-          ]
+          "pageText": {
+            "paragraphs": [
+              "Eine Abschlussarbeit liest man nach Monaten des Schreibens kaum mehr mit frischen Augen. Fehler und unklare Stellen fallen dann schlicht nicht mehr auf. Als Aussenstehende sehe ich, was Ihnen entgeht. Studierende erhalten von mir dieselbe Sorgfalt wie meine Auftraggeber:innen aus Verlagswesen und Wirtschaft."
+            ],
+            "bullets": [
+              "Bachelorarbeit, Masterarbeit oder Diplomarbeit",
+              "Arbeiten auf Deutsch oder auf Französisch",
+              "Auch wenn Sie nicht in Ihrer Erstsprache schreiben"
+            ]
+          }
         }
       ],
       "headline": "Damit Ihre Botschaft von A bis Z korrekt ist.",

@@ -26,8 +26,9 @@
   --color-surface: #f8f6f2;
 
   --font-title: var(--font-cormorant), "Cormorant Garamond", serif;
+  --font-heading: Georgia, "Times New Roman", serif;
   --font-sans: var(--font-source-sans), "Source Sans 3", Arial, sans-serif;
-  --font-logo: var(--font-logo-face), "Caladea", serif;
+  --font-logo: var(--font-heading);
 
   /* Motion */
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
@@ -70,7 +71,7 @@
 }
 
 @layer base {
-  /* Every heading is Cormorant Garamond; body text uses --font-sans
+  /* Every heading is Georgia bold; body text uses --font-sans
      (Source Sans 3). */
   h1,
   h2,
@@ -78,7 +79,8 @@
   h4,
   h5,
   h6 {
-    font-family: var(--font-title);
+    font-family: var(--font-heading);
+    font-weight: 700;
   }
   h1 {
     letter-spacing: -0.01em;

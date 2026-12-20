@@ -57,6 +57,8 @@ export default async function ServicePage({
   const sectionName = header.nav[section];
   const isCourses = section === "courses";
   const path = servicePath(section, slug);
+  // Only some services have bullets, so the JSON-inferred type needs widening.
+  const pageText: { paragraphs: string[]; bullets?: string[] } | undefined = item.pageText;
 
   return (
     <main className={`flex flex-1 flex-col service-page service-page--${section}`}>
@@ -97,15 +99,24 @@ export default async function ServicePage({
               {item.details.paragraphs.map((paragraph, i) => (
                 <p key={i}>{paragraph}</p>
               ))}
-              {/* Extra text that only the standalone page shows (the dialog keeps the manuscript text). */}
-              {item.pageSections?.map((section) => (
-                <div key={section.heading} className="space-y-4 pt-6 service-page__section">
-                  <h2 className="heading-3 service-page__heading">{section.heading}</h2>
-                  {section.paragraphs.map((paragraph, i) => (
-                    <p key={i}>{paragraph}</p>
-                  ))}
-                </div>
+              {/* Extra text that only the standalone page shows (the dialog keeps the manuscript text).
+                  It continues the manuscript text directly: no headings. */}
+              {pageText?.paragraphs.map((paragraph, i) => (
+                <p key={`page-${i}`}>{paragraph}</p>
               ))}
+              {pageText?.bullets && pageText.bullets.length > 0 && (
+                <ul className="space-y-2 service-page__list">
+                  {pageText.bullets.map((bullet, i) => (
+                    <li key={i} className="flex gap-2.5 service-page__list-item">
+                      <span
+                        aria-hidden
+                        className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-primary-800 service-page__bullet"
+                      />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           </div>
 

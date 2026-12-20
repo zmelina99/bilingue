@@ -45,7 +45,7 @@
         {
           "title": "Cours d'allemand",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.",
-          "imageAlt": "Deux jeunes femmes lisant un livre à une table (peinture, Michael Ancher, 1917)",
+          "imageAlt": "Paysage abstrait à l'aquarelle avec colonnes noires et formes architecturales en tons pastel (peinture, Paul Klee, 1919)",
           "details": {
             "paragraphs": [
               "Que ce soit pour l'école, le travail ou la naturalisation, j'adapte chaque cours à votre objectif et à votre rythme.",
@@ -61,7 +61,7 @@
         {
           "title": "Cours de français",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit in voluptate velit.",
-          "imageAlt": "Affiche Art nouveau d'une femme en bleu qui lit (William H. Bradley)",
+          "imageAlt": "Bassin de nénuphars aux fleurs roses et blanches (peinture, Claude Monet, 1914-1917)",
           "details": {
             "paragraphs": [
               "Parfaitement bilingue, je vous accompagne du premier mot jusqu'à une conversation assurée.",
@@ -77,7 +77,7 @@
         {
           "title": "Cours de conversation",
           "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-          "imageAlt": "Deux femmes en conversation autour d'un thé (peinture, Federico Zandomeneghi, v. 1892)",
+          "imageAlt": "Trois femmes en conversation autour d'un thé (pastel, Federico Zandomeneghi, v. 1892)",
           "details": {
             "paragraphs": [
               "Dans une ambiance détendue, vous réactivez vos connaissances et gagnez en aisance à l'oral.",
@@ -132,7 +132,7 @@
     },
     "services": {
       "title": "Prestations",
-      "imageAlt": "Estampe Art nouveau d'une femme lisant dans un cadre ornemental (Alphonse Mucha, 1901)",
+      "imageAlt": "Gravure en noir et blanc d'un enfant lisant un grand livre",
       "items": [
         {
           "title": "Correction",

@@ -1,21 +1,16 @@
 import type { Metadata } from "next";
-import ButtonLink from "@/components/ButtonLink";
 import ContactSection from "@/components/ContactSection";
-import Hero from "@/components/Hero";
+import ServiceIntro from "@/components/ServiceIntro";
 import PortraitSection from "@/components/PortraitSection";
 import RatesSection from "@/components/RatesSection";
-import Section from "@/components/Section";
 import ServiceList from "@/components/ServiceList";
-import heroArt from "@/assets/art/Thomas_Wilmer_Dewing_-_A_Reading_-_1897.jpg";
-import { brand } from "@/data/business";
 import { serviceSections } from "@/data/services";
 import { getDictionary, getLocale } from "@/lib/dictionaries";
-import { slugify } from "@/lib/slug";
 import { alternatesFor } from "@/lib/site";
 
 export async function generateMetadata(): Promise<Metadata> {
   const lang = await getLocale();
-  const { header, courses } = await getDictionary();
+  const { courses } = await getDictionary();
 
   return {
     title: courses.meta.title,
@@ -45,28 +40,11 @@ export default async function CoursesPage() {
 
   return (
     <main className="flex flex-1 flex-col courses">
-      <Hero
-        eyebrow={brand.name}
-        title={header.nav.courses}
-        image={heroArt}
-        imageAlt={courses.imageAlt}
-        actions={
-          <ButtonLink href="#contact" size="lg" arrow className="courses__contact-button">
-            {cta.requestLessons}
-          </ButtonLink>
-        }
-        strip={offer.items.map(({ title }) => ({
-          label: title,
-          href: `#${slugify(title)}`,
-        }))}
-      />
-
-      <Section
+      <ServiceIntro
         id="offer"
         eyebrow={offer.title}
         title={offer.headline}
         intro={offer.audience}
-        tone="surface"
       >
         <ServiceList
           items={offerItems}
@@ -80,7 +58,7 @@ export default async function CoursesPage() {
           }}
           className="md:grid-cols-3 courses__services"
         />
-      </Section>
+      </ServiceIntro>
 
       <PortraitSection />
 
