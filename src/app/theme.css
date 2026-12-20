@@ -13,6 +13,9 @@
   --color-primary-900: #000166;
   --color-primary-950: #000142;
 
+  /* Brand red, sampled from the logo. */
+  --color-brand-red: #ff0000;
+
   /* Deep navy for the closing contact + footer band */
   --color-ink: #10162a;
 

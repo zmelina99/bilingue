@@ -5,6 +5,8 @@ type Props = {
   id: string;
   eyebrow: string;
   title: string;
+  /** Optional second part of the title, shown in the body text colour. */
+  titleRest?: string;
   intro: string;
   /** Content shown under the header (the service list). */
   children: ReactNode;
@@ -17,6 +19,7 @@ export default function ServiceIntro({
   id,
   eyebrow,
   title,
+  titleRest,
   intro,
   children,
 }: Props) {
@@ -51,7 +54,10 @@ export default function ServiceIntro({
             <p className="eyebrow text-primary-800 service-intro__eyebrow">
               {eyebrow}
             </p>
-            <h1 className="heading-2 mt-3 service-intro__title">{title}</h1>
+            <h1 className="heading-2 mt-3 text-foreground service-intro__title">
+              {title}
+              {titleRest && <span className="text-foreground"> {titleRest}</span>}
+            </h1>
             <p className="body-text mt-4 md:mt-5 service-intro__text">
               {intro}
             </p>

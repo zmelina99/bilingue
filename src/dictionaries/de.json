@@ -138,7 +138,7 @@
           }
         }
       ],
-      "headline": "Sprachunterricht im Aeugstertal.",
+      "headline": "Individuelles Sprachcoaching, Nachhilfe und Konversation.",
       "audience": "Ein Angebot für Schüler:innen, Erwachsene, Anfänger:innen, Fortgeschrittene, Muttersprachige, Fremdsprachige und Expats."
     },
     "rates": {
@@ -282,7 +282,8 @@
           }
         }
       ],
-      "headline": "Damit Ihre Botschaft von A bis Z korrekt ist.",
+      "headline": "Ein professionelles Lektorat, damit",
+      "headlineRest": "Ihre Botschaft von A bis Z korrekt ist.",
       "audience": "Ein Angebot für Unternehmen, Verlage, Werbeagenturen, Textbüros, Studierende und andere Auftraggeber."
     },
     "rates": {

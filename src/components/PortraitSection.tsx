@@ -15,7 +15,7 @@ export default async function PortraitSection() {
     >
       <div className="page-x section-y grid-page items-start max-md:block max-md:pb-12 portrait__inner">
         <div className="max-md:contents md:col-span-4 portrait__intro">
-          <h2 id="portrait-title" className="eyebrow text-primary-800 portrait__title">
+          <h2 id="portrait-title" className="heading-2 portrait__title">
             {t.title}
           </h2>
           <figure className="max-md:float-right max-md:mt-1 max-md:mb-2 max-md:ml-5 md:mt-6 portrait__figure">

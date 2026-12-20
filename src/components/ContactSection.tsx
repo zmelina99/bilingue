@@ -43,12 +43,12 @@ export default async function ContactSection({
       <div className="page-x pt-20 pb-6 md:pt-24 contact__content">
         <h2
           id="contact-title"
-          className="text-[0.6875rem] font-bold tracking-[0.2em] uppercase text-primary-800 contact__title"
+          className="eyebrow text-primary-800 contact__title"
         >
           {t.title}
         </h2>
 
-        <p className="mt-3 max-w-[750px] font-title text-[1.5rem] leading-[1.3] text-foreground md:text-[1.875rem] contact__body">
+        <p className="heading-3 mt-3 max-w-[750px] contact__body">
           {t.body}
         </p>
       </div>

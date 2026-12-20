@@ -46,6 +46,7 @@ export default async function EditingPage() {
         id="services"
         eyebrow={services.title}
         title={services.headline}
+        titleRest={services.headlineRest}
         intro={services.audience}
       >
         <ServiceList
