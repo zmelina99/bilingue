@@ -32,7 +32,7 @@ export default async function Logo({
         <span className={`logo__name font-[family-name:var(--font-logo)] text-[clamp(14px,4.4vw,20px)] font-bold tracking-tight whitespace-nowrap ${tone === "light" ? "text-white" : "text-foreground"}`}>
           {brand.name}. {brand.tagline}
         </span>
-        <span className={`logo__descriptor mt-[6px] block font-[family-name:var(--font-logo)] text-[10px] font-normal tracking-[0.08em] whitespace-nowrap uppercase ${tone === "light" ? "text-white/60" : "text-secondary"}`}>
+        <span className={`logo__descriptor mt-[6px] block font-[family-name:var(--font-logo)] text-[0.625rem] font-normal tracking-[0.08em] whitespace-nowrap uppercase ${tone === "light" ? "text-white/60" : "text-secondary"}`}>
           {brand.owner}
         </span>
       </span>

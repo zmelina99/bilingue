@@ -25,8 +25,8 @@ export default function ServiceIntro({
       id={id}
       className="relative scroll-mt-16 overflow-hidden bg-surface service-intro"
     >
-      <div className="page-x section-y service-intro__inner">
-        <div className="relative pt-14 md:pt-0 lg:static service-intro__header">
+      <div className="page-x section-y max-md:pt-1! max-md:pb-8! service-intro__inner">
+        <div className="relative pt-10 md:pt-0 lg:static service-intro__header">
           {/* Desktop: sprig sits against the viewport right edge (positioned against the section). */}
           <Image
             src="/iris-sprig.png"
@@ -45,7 +45,7 @@ export default function ServiceIntro({
             width={1024}
             height={1536}
             sizes="140px"
-            className="pointer-events-none absolute -top-8 -right-6 h-28 w-auto -scale-x-100 select-none md:hidden service-intro__sprig service-intro__sprig--mobile"
+            className="pointer-events-none absolute -top-4 -right-6 h-24 w-auto -scale-x-100 select-none md:hidden service-intro__sprig service-intro__sprig--mobile"
           />
           <div className="relative z-10">
             <p className="eyebrow text-primary-800 service-intro__eyebrow">

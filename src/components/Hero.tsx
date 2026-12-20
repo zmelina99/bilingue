@@ -46,11 +46,11 @@ export default function Hero({
         {/* Hero text — left column on desktop, first on mobile.
             At lg+ a left pad clears the full width of the diagonal sprig so the
             text never overlaps it. */}
-        <div className="md:col-span-5 md:col-start-1 md:row-start-1 lg:col-span-6 lg:pl-[180px] xl:pl-[220px] hero__content">
+        <div className="@container md:col-span-6 md:col-start-1 md:row-start-1 relative z-10 lg:col-span-6 lg:pl-[110px] xl:pl-[130px] hero__content">
           {eyebrow && <p className="eyebrow text-primary-800 hero__eyebrow">{eyebrow}</p>}
 
           <h1
-            className={`${eyebrow ? "mt-3" : "-translate-y-6"} heading-hero md:text-[clamp(2.5rem,5.4vw,5.25rem)]! lg:text-[clamp(2.5rem,4.2vw,5.25rem)]! text-balance [hyphens:none] hero__title`}
+            className={`${eyebrow ? "mt-3" : "-translate-y-6"} heading-hero text-[length:min(clamp(2.5rem,6vw,5.25rem),8.6cqw)]! md:text-[length:min(clamp(2.5rem,5.4vw,5.25rem),8.6cqw)]! lg:text-[length:min(clamp(2.5rem,4.2vw,5.25rem),8.6cqw)]! text-balance [hyphens:none] [overflow-wrap:break-word] hero__title`}
           >
             {title}
           </h1>

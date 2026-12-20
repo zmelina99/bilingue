@@ -45,7 +45,7 @@ export default function ServiceList({
           <li
             key={item.title}
             id={slugify(item.title)}
-            className="group relative flex scroll-mt-24 flex-col service-list__item service-list__item--card"
+            className="group @container relative flex scroll-mt-24 flex-col service-list__item service-list__item--card"
           >
             <Reveal>
               <div className="relative aspect-[3/2] w-full overflow-hidden rounded-lg bg-surface service-list__media">
@@ -58,7 +58,7 @@ export default function ServiceList({
                 />
               </div>
             </Reveal>
-            <h3 className="mt-5 heading-4 text-[28px]! service-list__title">
+            <h3 className="mt-5 heading-4 text-[length:min(1.75rem,8.6cqw)]! [overflow-wrap:break-word] service-list__title">
               {item.title}
             </h3>
             <p className="mt-3 flex-1 leading-relaxed text-foreground/70 service-list__body">
