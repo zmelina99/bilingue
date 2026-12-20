@@ -36,7 +36,8 @@ export async function serviceMetadata(
 ): Promise<Metadata> {
   const lang = await getLocale();
   const { dictionary, item } = await load(section, slug);
-  const title = item.title;
+  // Courses are local: the location goes into the <title> only, not the visible heading.
+  const title = section === "courses" ? `${item.title} im Aeugstertal` : item.title;
   return {
     title,
     description: item.body,
