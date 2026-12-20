@@ -138,8 +138,10 @@ body {
 
 /* Landing page: the page canvas (also the phone browser's bottom bar and
    overscroll area) is beige like the page, not white. */
-html:has(.home),
-html:has(.home) body {
+/* `:not([style*="display: none"])`: after navigating away, React keeps the previous page in the
+   DOM hidden (inline `display: none`); only the visible landing page counts. */
+html:has(.home:not([style*="display: none"])),
+html:has(.home:not([style*="display: none"])) body {
   background: var(--color-surface);
 }
 
