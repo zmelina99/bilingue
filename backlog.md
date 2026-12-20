@@ -16,7 +16,11 @@ From the project audit of 2026-12-20.
 ## SEO gaps
 
 - [ ] **Social preview image.** No `og:image` on any page; shared links show no picture. Also add `og:url`, `og:siteName`, `og:locale`, `og:type`.
-- [ ] **Thin content.** Home meta description is 68 characters and repeats the H1. Service pages need the 200–500 extra words per service (waiting on the client).
+- [ ] **Home meta description (not visible on the page).** New 157-character text set on 2026-12-20. Waiting on the client's approval.
+  - Stored in: `src/dictionaries/de.json` → `meta.description`
+  - Text to approve:
+    > Deutsch- und Französischunterricht im Aeugstertal oder online. Lektorat und Korrektorat für Unternehmen, Verlage und Abschlussarbeiten. Perfekt zweisprachig.
+- [ ] **More text on service pages (nice to have).** Each standalone page already has ~60–80 extra words (`pageText`). The plan was 200–500 per service; more in her own words would help, especially the Lektorat pages. Waiting on the client.
 - [ ] **Root redirect is temporary.** `/` → `/de` returns 307 (`src/proxy.ts`); use a permanent 308/301.
 - [ ] **Incomplete structured data.** `ProfessionalService` has no `logo`/`image`, no `sameAs` (Google Business Profile) and no `geo`.
 - [ ] **Brand name in FR/EN.** `fr.json` / `en.json` still use "Bilingue · Sprachcoaching & Lektorat" instead of "Bilingue. Sprachen & mehr".
