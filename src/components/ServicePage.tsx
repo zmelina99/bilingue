@@ -90,10 +90,10 @@ export default async function ServicePage({
       />
 
       <section className="bg-surface section service-page__content">
-        <div className="page-x section-y pb-0!">
+        <div className="page-x pt-12 md:pt-12 pb-0!">
           <div className="grid-page items-start">
-            <div className="space-y-4 md:col-span-7 body-text">
-              <p className="font-title text-[1.5rem] leading-[1.3] text-foreground md:text-[1.875rem]">
+            <div className="space-y-4 text-justify hyphens-auto md:col-span-8 md:col-start-3 body-text">
+              <p className="heading-3 text-center text-balance hyphens-none text-foreground">
                 {item.body}
               </p>
               {item.details.paragraphs.map((paragraph, i) => (
@@ -121,7 +121,7 @@ export default async function ServicePage({
           </div>
 
           {/* Two clear next steps: ask for this service, or see the others. */}
-          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4 service-page__actions">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-4 service-page__actions">
             <ButtonLink href="#contact" size="md" arrow>
               {isCourses ? cta.requestLessons : cta.requestEditing}
             </ButtonLink>

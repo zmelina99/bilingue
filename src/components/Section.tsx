@@ -115,7 +115,7 @@ export default function Section({
       aria-labelledby={`${id}-title`}
       className={`scroll-mt-16 section ${isCentered ? "section--centered" : ""} ${tone === "surface" ? "section--surface" : ""} ${band}`}
     >
-      <div className={`page-x section-y section__inner ${closeToPrevious ? "pt-12!" : ""}`}>
+      <div className={`page-x section-y section__inner ${closeToPrevious ? "pt-20! md:pt-24!" : ""}`}>
         {aside ? (
           <div className="grid-page items-start section__split">
             <div className={`md:col-span-4 ${flip ? "md:col-start-9 md:row-start-1" : ""} section__main`}>
