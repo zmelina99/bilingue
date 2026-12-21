@@ -107,7 +107,6 @@ export default async function ServicePage({
               {pageText?.paragraphs.map((paragraph, i) => (
                 <p key={`page-${i}`}>{paragraph}</p>
               ))}
-              {isCourses && <p>{regionText(dictionary.courses.region)}</p>}
               {pageText?.bullets && pageText.bullets.length > 0 && (
                 <ul className="space-y-2 service-page__list">
                   {pageText.bullets.map((bullet, i) => (
@@ -146,6 +145,7 @@ export default async function ServicePage({
       <ContactSection
         inquiryLabel={isCourses ? cta.requestLessons : cta.requestEditing}
         defaultService={isCourses ? "coaching" : "editing"}
+        note={isCourses ? regionText(dictionary.courses.region) : undefined}
       />
     </main>
   );
